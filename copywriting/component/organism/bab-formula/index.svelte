@@ -1,0 +1,24 @@
+<script lang="ts">
+	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import StructuredTextEditor from '$stylist/input/component/organism/structured-text-editor/index.svelte';
+	import { createFrameworkTextBlocks } from '$stylist/marketing/function/create/framework-text-blocks';
+	import { TOKEN_COPYWRITING_BAB_FORMULA_ZONE } from '$stylist/copywriting/const/array/bab-formula-zone';
+	import { COPYWRITING_BAB_FORMULA_RULE } from '$stylist/copywriting/const/record/bab-formula-rule';
+	import { COPYWRITING_BAB_FORMULA_MESSAGE } from '$stylist/copywriting/const/record/bab-formula-message';
+	import { useMessage } from '$stylist/localization/function/hook/use-message';
+	import type { RecipeBabFormula } from '$stylist/copywriting/interface/recipe/bab-formula';
+
+	let { values, onchange, title, description, class: className = '' }: RecipeBabFormula = $props();
+	const t = useMessage(COPYWRITING_BAB_FORMULA_MESSAGE);
+	const blocks = $derived(
+		createFrameworkTextBlocks(TOKEN_COPYWRITING_BAB_FORMULA_ZONE, t, COPYWRITING_BAB_FORMULA_RULE)
+	);
+</script>
+
+<FrameworkPanel
+	title={title ?? t('title')}
+	description={description ?? t('description')}
+	class={['copywriting-bab-formula', className].filter(Boolean).join(' ')}
+>
+	<StructuredTextEditor {blocks} {values} {onchange} label={title ?? t('title')} />
+</FrameworkPanel>

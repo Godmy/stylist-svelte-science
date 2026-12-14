@@ -1,0 +1,77 @@
+import type { MessageCatalog } from '$stylist/localization/type/object/message-catalog';
+
+/** Messages of GagneNineEvents: Gagné’s nine events of instruction. */
+export const EDUCATION_GAGNE_NINE_EVENTS_MESSAGE = {
+	id: 'education/component/organism/gagne-nine-events',
+	role: {
+		title: 'title',
+		description: 'content',
+		empty: 'empty',
+		gainAttention: 'title',
+		gainAttentionHint: 'hint',
+		informObjectives: 'title',
+		informObjectivesHint: 'hint',
+		recallPrior: 'title',
+		recallPriorHint: 'hint',
+		presentContent: 'title',
+		presentContentHint: 'hint',
+		guideLearning: 'title',
+		guideLearningHint: 'hint',
+		elicitPerformance: 'title',
+		elicitPerformanceHint: 'hint',
+		provideFeedback: 'title',
+		provideFeedbackHint: 'hint',
+		assessPerformance: 'title',
+		assessPerformanceHint: 'hint',
+		enhanceRetention: 'title',
+		enhanceRetentionHint: 'hint'
+	},
+	text: {
+		en: {
+			title: 'Gagné’s nine events of instruction',
+			description: 'The order of a lesson that helps learning stick.',
+			empty: 'Nothing yet',
+			gainAttention: 'Gain attention',
+			gainAttentionHint: 'Hook the learner',
+			informObjectives: 'Inform objectives',
+			informObjectivesHint: 'Say what they will learn',
+			recallPrior: 'Stimulate recall',
+			recallPriorHint: 'Connect to what they know',
+			presentContent: 'Present content',
+			presentContentHint: 'Show the new material',
+			guideLearning: 'Guide learning',
+			guideLearningHint: 'Examples and cues',
+			elicitPerformance: 'Elicit performance',
+			elicitPerformanceHint: 'Let them practise',
+			provideFeedback: 'Provide feedback',
+			provideFeedbackHint: 'Tell them how they did',
+			assessPerformance: 'Assess performance',
+			assessPerformanceHint: 'Check mastery',
+			enhanceRetention: 'Enhance retention and transfer',
+			enhanceRetentionHint: 'Apply in new situations'
+		},
+		ru: {
+			title: 'Девять событий обучения Ганье',
+			description: 'Порядок урока, при котором знания закрепляются.',
+			empty: 'Пока пусто',
+			gainAttention: 'Привлечь внимание',
+			gainAttentionHint: 'Зацепить ученика',
+			informObjectives: 'Сообщить цели',
+			informObjectivesHint: 'Сказать, чему научатся',
+			recallPrior: 'Актуализировать знания',
+			recallPriorHint: 'Связать с тем, что знают',
+			presentContent: 'Подать материал',
+			presentContentHint: 'Показать новое',
+			guideLearning: 'Направить обучение',
+			guideLearningHint: 'Примеры и подсказки',
+			elicitPerformance: 'Дать практику',
+			elicitPerformanceHint: 'Пусть попробуют сами',
+			provideFeedback: 'Дать обратную связь',
+			provideFeedbackHint: 'Сказать, как получилось',
+			assessPerformance: 'Оценить результат',
+			assessPerformanceHint: 'Проверить усвоение',
+			enhanceRetention: 'Закрепить и перенести',
+			enhanceRetentionHint: 'Применить в новых ситуациях'
+		}
+	}
+} as const satisfies MessageCatalog;
