@@ -1,0 +1,77 @@
+import type { MessageCatalog } from '$stylist/localization/type/object/message-catalog';
+
+/** Messages of LeanCanvas: heading, zones with their guiding hints and labels. */
+export const MARKETING_LEAN_CANVAS_MESSAGE = {
+	id: 'marketing/component/organism/lean-canvas',
+	role: {
+		title: 'title',
+		description: 'content',
+		empty: 'empty',
+		problem: 'title',
+		problemHint: 'hint',
+		solution: 'title',
+		solutionHint: 'hint',
+		keyMetrics: 'title',
+		keyMetricsHint: 'hint',
+		uniqueValueProposition: 'title',
+		uniqueValuePropositionHint: 'hint',
+		unfairAdvantage: 'title',
+		unfairAdvantageHint: 'hint',
+		channels: 'title',
+		channelsHint: 'hint',
+		customerSegments: 'title',
+		customerSegmentsHint: 'hint',
+		costStructure: 'title',
+		costStructureHint: 'hint',
+		revenueStreams: 'title',
+		revenueStreamsHint: 'hint'
+	},
+	text: {
+		en: {
+			title: 'Lean Canvas',
+			description: 'A one-page plan for a startup idea.',
+			empty: 'Nothing yet',
+			problem: 'Problem',
+			problemHint: 'Top three problems',
+			solution: 'Solution',
+			solutionHint: 'Top three features',
+			keyMetrics: 'Key metrics',
+			keyMetricsHint: 'Numbers that show progress',
+			uniqueValueProposition: 'Unique value proposition',
+			uniqueValuePropositionHint: 'A single, clear, compelling message',
+			unfairAdvantage: 'Unfair advantage',
+			unfairAdvantageHint: 'What cannot be easily copied',
+			channels: 'Channels',
+			channelsHint: 'Path to customers',
+			customerSegments: 'Customer segments',
+			customerSegmentsHint: 'Target customers and early adopters',
+			costStructure: 'Cost structure',
+			costStructureHint: 'Acquisition, hosting, people',
+			revenueStreams: 'Revenue streams',
+			revenueStreamsHint: 'Pricing model, lifetime value, margin'
+		},
+		ru: {
+			title: 'Lean Canvas',
+			description: 'План стартап-идеи на одной странице.',
+			empty: 'Пока пусто',
+			problem: 'Проблема',
+			problemHint: 'Три главные проблемы',
+			solution: 'Решение',
+			solutionHint: 'Три главные функции',
+			keyMetrics: 'Ключевые метрики',
+			keyMetricsHint: 'Числа, которые показывают прогресс',
+			uniqueValueProposition: 'Уникальное ценностное предложение',
+			uniqueValuePropositionHint: 'Одно ясное и убедительное сообщение',
+			unfairAdvantage: 'Скрытое преимущество',
+			unfairAdvantageHint: 'Что нельзя легко скопировать',
+			channels: 'Каналы',
+			channelsHint: 'Путь к клиентам',
+			customerSegments: 'Сегменты клиентов',
+			customerSegmentsHint: 'Целевые клиенты и ранние последователи',
+			costStructure: 'Структура затрат',
+			costStructureHint: 'Привлечение, хостинг, люди',
+			revenueStreams: 'Потоки доходов',
+			revenueStreamsHint: 'Модель цены, LTV, маржа'
+		}
+	}
+} as const satisfies MessageCatalog;

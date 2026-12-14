@@ -1,0 +1,20 @@
+/** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
+export { MARKETING_ABTEST_CONFIGURATOR_MESSAGE } from './abtest-configurator-message';
+export { MARKETING_ANSOFF_MATRIX_MESSAGE } from './ansoff-matrix-message';
+export { MARKETING_BCG_MATRIX_MESSAGE } from './bcg-matrix-message';
+export { MARKETING_BUSINESS_MODEL_CANVAS_MESSAGE } from './business-model-canvas-message';
+export { MARKETING_BUYER_PERSONA_MESSAGE } from './buyer-persona-message';
+export { MARKETING_CONVERSION_FUNNEL_MESSAGE } from './conversion-funnel-message';
+export { MARKETING_JOBS_TO_BE_DONE_MESSAGE } from './jobs-to-be-done-message';
+export { MARKETING_LEAN_CANVAS_MESSAGE } from './lean-canvas-message';
+export { MARKETING_MARKETING_MIX_4P_MESSAGE } from './marketing-mix-4p-message';
+export { MARKETING_MARKETING_MIX_7P_MESSAGE } from './marketing-mix-7p-message';
+export { MARKETING_PESTLE_ANALYSIS_MESSAGE } from './pestle-analysis-message';
+export { MARKETING_PORTER_FIVE_FORCES_MESSAGE } from './porter-five-forces-message';
+export { MARKETING_PROMO_BANNER_MESSAGE } from './promo-banner-message';
+export { MARKETING_STP_SEGMENTATION_MESSAGE } from './stp-segmentation-message';
+export { MARKETING_SWOT_ANALYSIS_MESSAGE } from './swot-analysis-message';
+export { MARKETING_TEST_RESULTS_VIEWER_MESSAGE } from './test-results-viewer-message';
+export { MARKETING_TRAFFIC_ANALYTICS_MESSAGE } from './traffic-analytics-message';
+export { MARKETING_USER_BEHAVIOR_METRICS_MESSAGE } from './user-behavior-metrics-message';
+export { MARKETING_VALUE_PROPOSITION_CANVAS_MESSAGE } from './value-proposition-canvas-message';

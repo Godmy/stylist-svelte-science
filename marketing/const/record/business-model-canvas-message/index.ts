@@ -1,0 +1,77 @@
+import type { MessageCatalog } from '$stylist/localization/type/object/message-catalog';
+
+/** Messages of BusinessModelCanvas: heading, zones with their guiding hints and labels. */
+export const MARKETING_BUSINESS_MODEL_CANVAS_MESSAGE = {
+	id: 'marketing/component/organism/business-model-canvas',
+	role: {
+		title: 'title',
+		description: 'content',
+		empty: 'empty',
+		keyPartners: 'title',
+		keyPartnersHint: 'hint',
+		keyActivities: 'title',
+		keyActivitiesHint: 'hint',
+		keyResources: 'title',
+		keyResourcesHint: 'hint',
+		valuePropositions: 'title',
+		valuePropositionsHint: 'hint',
+		customerRelationships: 'title',
+		customerRelationshipsHint: 'hint',
+		channels: 'title',
+		channelsHint: 'hint',
+		customerSegments: 'title',
+		customerSegmentsHint: 'hint',
+		costStructure: 'title',
+		costStructureHint: 'hint',
+		revenueStreams: 'title',
+		revenueStreamsHint: 'hint'
+	},
+	text: {
+		en: {
+			title: 'Business Model Canvas',
+			description: 'How the business creates, delivers and captures value.',
+			empty: 'Nothing yet',
+			keyPartners: 'Key partners',
+			keyPartnersHint: 'Who helps us?',
+			keyActivities: 'Key activities',
+			keyActivitiesHint: 'What must we do well?',
+			keyResources: 'Key resources',
+			keyResourcesHint: 'What do we need?',
+			valuePropositions: 'Value propositions',
+			valuePropositionsHint: 'Why do customers choose us?',
+			customerRelationships: 'Customer relationships',
+			customerRelationshipsHint: 'How do we keep them?',
+			channels: 'Channels',
+			channelsHint: 'How do we reach them?',
+			customerSegments: 'Customer segments',
+			customerSegmentsHint: 'For whom do we create value?',
+			costStructure: 'Cost structure',
+			costStructureHint: 'What are the main costs?',
+			revenueStreams: 'Revenue streams',
+			revenueStreamsHint: 'What are customers paying for?'
+		},
+		ru: {
+			title: 'Бизнес-модель Остервальдера',
+			description: 'Как бизнес создаёт, доставляет и получает ценность.',
+			empty: 'Пока пусто',
+			keyPartners: 'Ключевые партнёры',
+			keyPartnersHint: 'Кто нам помогает?',
+			keyActivities: 'Ключевые виды деятельности',
+			keyActivitiesHint: 'Что мы должны делать хорошо?',
+			keyResources: 'Ключевые ресурсы',
+			keyResourcesHint: 'Что нам нужно?',
+			valuePropositions: 'Ценностные предложения',
+			valuePropositionsHint: 'Почему клиенты выбирают нас?',
+			customerRelationships: 'Взаимоотношения с клиентами',
+			customerRelationshipsHint: 'Как мы их удерживаем?',
+			channels: 'Каналы',
+			channelsHint: 'Как мы до них доходим?',
+			customerSegments: 'Потребительские сегменты',
+			customerSegmentsHint: 'Для кого мы создаём ценность?',
+			costStructure: 'Структура издержек',
+			costStructureHint: 'Каковы основные затраты?',
+			revenueStreams: 'Потоки доходов',
+			revenueStreamsHint: 'За что платят клиенты?'
+		}
+	}
+} as const satisfies MessageCatalog;
