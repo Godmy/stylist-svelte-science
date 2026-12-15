@@ -1,0 +1,30 @@
+/** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
+export {
+	AddieModel,
+	BloomTaxonomy,
+	CompetencyMap,
+	GagneNineEvents,
+	KirkpatrickModel,
+	SamModel
+} from './component';
+export {
+	EDUCATION_ADDIE_MODEL_MESSAGE,
+	EDUCATION_BLOOM_TAXONOMY_MESSAGE,
+	EDUCATION_COMPETENCY_MAP_MESSAGE,
+	EDUCATION_GAGNE_NINE_EVENTS_MESSAGE,
+	EDUCATION_KIRKPATRICK_MODEL_MESSAGE,
+	EDUCATION_SAM_MODEL_MESSAGE,
+	TOKEN_EDUCATION_ADDIE_MODEL_ZONE,
+	TOKEN_EDUCATION_BLOOM_TAXONOMY_ZONE,
+	TOKEN_EDUCATION_GAGNE_NINE_EVENTS_ZONE,
+	TOKEN_EDUCATION_KIRKPATRICK_MODEL_ZONE,
+	TOKEN_EDUCATION_SAM_MODEL_ZONE
+} from './const';
+export type {
+	RecipeAddieModel,
+	RecipeBloomTaxonomy,
+	RecipeCompetencyMap,
+	RecipeGagneNineEvents,
+	RecipeKirkpatrickModel,
+	RecipeSamModel
+} from './interface';

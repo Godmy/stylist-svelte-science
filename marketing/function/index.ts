@@ -1,9 +1,17 @@
 /** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
 export {
 	createBuyerPersonaCards,
+	createFrameworkCards,
+	createFrameworkLabels,
+	createFrameworkScores,
+	createFrameworkTextBlocks,
 	createJobStoryCards,
 	createMarketingFrameworkBlocks,
-	createPorterForceScores
+	createPorterForceScores,
+	createSelectionTones
 } from './create';
-export { mergeBcgEntries } from './merge';
+export {
+	mergeBcgEntries,
+	mergeFrameworkBlockValues
+} from './merge';
 export { resolveBcgQuadrant } from './resolve';

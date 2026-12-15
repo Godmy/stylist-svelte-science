@@ -1,0 +1,22 @@
+/** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
+export { COPYWRITING_AIDA_FORMULA_MESSAGE } from './aida-formula-message';
+export { COPYWRITING_AIDA_FORMULA_RULE } from './aida-formula-rule';
+export { COPYWRITING_BAB_FORMULA_MESSAGE } from './bab-formula-message';
+export { COPYWRITING_BAB_FORMULA_RULE } from './bab-formula-rule';
+export { COPYWRITING_COPYWRITING_BRIEF_MESSAGE } from './copywriting-brief-message';
+export { COPYWRITING_COPYWRITING_BRIEF_RULE } from './copywriting-brief-rule';
+export { COPYWRITING_FAB_FORMULA_MESSAGE } from './fab-formula-message';
+export { COPYWRITING_FAB_FORMULA_RULE } from './fab-formula-rule';
+export { COPYWRITING_HEADLINE_4U_MESSAGE } from './headline-4u-message';
+export { COPYWRITING_INFO_STYLE_CHECKER_MESSAGE } from './info-style-checker-message';
+export { COPYWRITING_INFO_STYLE_CHECKER_RULE } from './info-style-checker-rule';
+export { COPYWRITING_LEAD_TYPES_MESSAGE } from './lead-types-message';
+export { COPYWRITING_ODC_FORMULA_MESSAGE } from './odc-formula-message';
+export { COPYWRITING_ODC_FORMULA_RULE } from './odc-formula-rule';
+export { COPYWRITING_OFFER_BUILDER_MESSAGE } from './offer-builder-message';
+export { COPYWRITING_PAS_FORMULA_MESSAGE } from './pas-formula-message';
+export { COPYWRITING_PAS_FORMULA_RULE } from './pas-formula-rule';
+export { COPYWRITING_SALES_PAGE_STRUCTURE_MESSAGE } from './sales-page-structure-message';
+export { COPYWRITING_SCHWARTZ_AWARENESS_LEVELS_MESSAGE } from './schwartz-awareness-levels-message';
+export { COPYWRITING_UNIQUE_SELLING_PROPOSITION_MESSAGE } from './unique-selling-proposition-message';
+export { COPYWRITING_UNIQUE_SELLING_PROPOSITION_RULE } from './unique-selling-proposition-rule';

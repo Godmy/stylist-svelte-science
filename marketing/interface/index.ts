@@ -29,6 +29,8 @@ export type {
 	SlotABTestConfigurator,
 	SlotABTestVariant,
 	SlotFrameworkEntries,
+	SlotFrameworkScores,
+	SlotFrameworkText,
 	SlotFunnelStep,
 	SlotHeroCta,
 	SlotTestResult

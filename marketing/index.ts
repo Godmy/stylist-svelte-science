@@ -64,10 +64,16 @@ export {
 } from './const';
 export {
 	createBuyerPersonaCards,
+	createFrameworkCards,
+	createFrameworkLabels,
+	createFrameworkScores,
+	createFrameworkTextBlocks,
 	createJobStoryCards,
 	createMarketingFrameworkBlocks,
 	createPorterForceScores,
+	createSelectionTones,
 	mergeBcgEntries,
+	mergeFrameworkBlockValues,
 	resolveBcgQuadrant
 } from './function';
 export type {
@@ -104,6 +110,8 @@ export type {
 	SlotABTestConfigurator,
 	SlotABTestVariant,
 	SlotFrameworkEntries,
+	SlotFrameworkScores,
+	SlotFrameworkText,
 	SlotFunnelStep,
 	SlotHeroCta,
 	SlotTestResult
