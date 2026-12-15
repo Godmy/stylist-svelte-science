@@ -1,0 +1,30 @@
+{
+	"id": "audience/component/organism/pain-gain-map",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"audience",
+		"segmentation",
+		"value proposition"
+	],
+	"sources": [
+		{
+			"title": "Value Proposition Design",
+			"author": "Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, Alan Smith",
+			"year": 2014
+		}
+	],
+	"related": [
+		"audience/component/organism/customer-avatar",
+		"audience/component/organism/segment-product-matrix",
+		"marketing/component/organism/value-proposition-canvas",
+		"marketing/component/organism/jobs-to-be-done"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"id": "audience/component/organism/segment-product-matrix",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"segmentation",
+		"product portfolio",
+		"offer"
+	],
+	"sources": [
+		{
+			"title": "Defining the Business: The Starting Point of Strategic Planning",
+			"author": "Derek F. Abell",
+			"year": 1980
+		},
+		{
+			"title": "Marketing Management",
+			"author": "Philip Kotler, Kevin Lane Keller",
+			"year": 2016
+		}
+	],
+	"related": [
+		"audience/component/organism/segment-attractiveness-matrix",
+		"audience/component/organism/pain-gain-map",
+		"marketing/component/organism/ansoff-matrix"
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"id": "audience/component/organism/kano-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"product",
+		"prioritisation",
+		"customer satisfaction"
+	],
+	"origin": {
+		"author": "Noriaki Kano",
+		"year": 1984
+	},
+	"sources": [
+		{
+			"title": "Attractive quality and must-be quality",
+			"author": "Noriaki Kano, Nobuhiku Seraku, Fumio Takahashi, Shinichi Tsuji",
+			"year": 1984
+		},
+		{
+			"title": "Kano model analysis in product design",
+			"author": "Kurt Matzler, Hans H. Hinterhuber",
+			"year": 1998
+		}
+	],
+	"related": [
+		"audience/component/organism/pain-gain-map",
+		"audience/component/organism/product-market-fit-survey",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

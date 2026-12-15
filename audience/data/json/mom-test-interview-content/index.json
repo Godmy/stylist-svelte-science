@@ -1,0 +1,34 @@
+{
+	"id": "audience/component/organism/mom-test-interview",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"customer interview",
+		"customer development",
+		"research"
+	],
+	"origin": {
+		"author": "Rob Fitzpatrick",
+		"year": 2013
+	},
+	"sources": [
+		{
+			"title": "The Mom Test",
+			"author": "Rob Fitzpatrick",
+			"year": 2013,
+			"url": "https://www.momtestbook.com/"
+		}
+	],
+	"related": [
+		"audience/component/organism/customer-avatar",
+		"audience/component/organism/product-market-fit-survey",
+		"audience/component/organism/empathy-map"
+	]
+}

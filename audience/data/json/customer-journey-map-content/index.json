@@ -1,0 +1,35 @@
+{
+	"id": "audience/component/organism/customer-journey-map",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"customer journey",
+		"service design",
+		"experience"
+	],
+	"sources": [
+		{
+			"title": "This Is Service Design Thinking",
+			"author": "Marc Stickdorn, Jakob Schneider",
+			"year": 2011
+		},
+		{
+			"title": "Journey Mapping 101",
+			"author": "Sarah Gibbons, Nielsen Norman Group",
+			"year": 2018,
+			"url": "https://www.nngroup.com/articles/journey-mapping-101/"
+		}
+	],
+	"related": [
+		"audience/component/organism/customer-avatar",
+		"audience/component/organism/empathy-map",
+		"sales-funnels/component/organism/funnel-map"
+	]
+}

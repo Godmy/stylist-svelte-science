@@ -1,0 +1,33 @@
+{
+	"id": "audience/component/organism/segmentation-5w",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"segmentation",
+		"audience",
+		"targeting"
+	],
+	"origin": {
+		"author": "Mark Sherrington",
+		"year": 2003
+	},
+	"sources": [
+		{
+			"title": "Added Value: The Alchemy of Brand-Led Growth",
+			"author": "Mark Sherrington",
+			"year": 2003
+		}
+	],
+	"related": [
+		"audience/component/organism/segment-attractiveness-matrix",
+		"audience/component/organism/customer-avatar",
+		"marketing/component/organism/stp-segmentation"
+	]
+}

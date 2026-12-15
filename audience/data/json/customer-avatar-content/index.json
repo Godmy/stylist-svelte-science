@@ -1,0 +1,34 @@
+{
+	"id": "audience/component/organism/customer-avatar",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"audience",
+		"persona",
+		"customer research"
+	],
+	"sources": [
+		{
+			"title": "The Inmates Are Running the Asylum",
+			"author": "Alan Cooper",
+			"year": 1999
+		},
+		{
+			"title": "Customer Avatar Worksheet",
+			"author": "DigitalMarketer"
+		}
+	],
+	"related": [
+		"audience/component/organism/empathy-map",
+		"audience/component/organism/pain-gain-map",
+		"audience/component/organism/mom-test-interview",
+		"marketing/component/organism/buyer-persona"
+	]
+}

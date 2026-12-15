@@ -1,0 +1,35 @@
+{
+	"id": "audience/component/organism/rfm-analysis",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"segmentation",
+		"customer data",
+		"retention",
+		"crm"
+	],
+	"sources": [
+		{
+			"title": "Strategic Database Marketing",
+			"author": "Arthur M. Hughes",
+			"year": 1994
+		},
+		{
+			"title": "Database Marketing: Analyzing and Managing Customers",
+			"author": "Robert C. Blattberg, Byung-Do Kim, Scott A. Neslin",
+			"year": 2008
+		}
+	],
+	"related": [
+		"audience/component/organism/segment-product-matrix",
+		"audience/component/organism/customer-journey-map",
+		"sales-funnels/component/organism/email-sequence"
+	]
+}

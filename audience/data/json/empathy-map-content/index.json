@@ -1,0 +1,38 @@
+{
+	"id": "audience/component/organism/empathy-map",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"audience",
+		"empathy",
+		"design thinking"
+	],
+	"origin": {
+		"author": "Dave Gray, XPLANE",
+		"year": 2010
+	},
+	"sources": [
+		{
+			"title": "Gamestorming",
+			"author": "Dave Gray, Sunni Brown, James Macanufo",
+			"year": 2010
+		},
+		{
+			"title": "Updated Empathy Map Canvas",
+			"author": "Dave Gray",
+			"year": 2017
+		}
+	],
+	"related": [
+		"audience/component/organism/customer-avatar",
+		"audience/component/organism/customer-journey-map",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

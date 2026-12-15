@@ -1,0 +1,39 @@
+{
+	"id": "audience/component/organism/product-market-fit-survey",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"product-market fit",
+		"survey",
+		"metrics"
+	],
+	"origin": {
+		"author": "Sean Ellis",
+		"year": 2009
+	},
+	"sources": [
+		{
+			"title": "Hacking Growth",
+			"author": "Sean Ellis, Morgan Brown",
+			"year": 2017
+		},
+		{
+			"title": "How Superhuman Built an Engine to Find Product/Market Fit",
+			"author": "Rahul Vohra, First Round Review",
+			"year": 2018,
+			"url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/"
+		}
+	],
+	"related": [
+		"audience/component/organism/mom-test-interview",
+		"audience/component/organism/kano-model",
+		"analytics/component/organism/north-star-metric"
+	]
+}
