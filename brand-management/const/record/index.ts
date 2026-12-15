@@ -1,5 +1,6 @@
 /** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
 export { BRAND_MANAGEMENT_BRAND_ARCHETYPES_MESSAGE } from './brand-archetypes-message';
+export { BRAND_MANAGEMENT_CONTENT } from './brand-management-content';
 export { BRAND_MANAGEMENT_BRAND_PLATFORM_MESSAGE } from './brand-platform-message';
 export { BRAND_MANAGEMENT_BRAND_PLATFORM_RULE } from './brand-platform-rule';
 export { BRAND_MANAGEMENT_BRAND_WHEEL_MESSAGE } from './brand-wheel-message';

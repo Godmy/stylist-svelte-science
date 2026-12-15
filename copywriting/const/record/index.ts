@@ -5,6 +5,7 @@ export { COPYWRITING_BAB_FORMULA_MESSAGE } from './bab-formula-message';
 export { COPYWRITING_BAB_FORMULA_RULE } from './bab-formula-rule';
 export { COPYWRITING_COPYWRITING_BRIEF_MESSAGE } from './copywriting-brief-message';
 export { COPYWRITING_COPYWRITING_BRIEF_RULE } from './copywriting-brief-rule';
+export { COPYWRITING_CONTENT } from './copywriting-content';
 export { COPYWRITING_FAB_FORMULA_MESSAGE } from './fab-formula-message';
 export { COPYWRITING_FAB_FORMULA_RULE } from './fab-formula-rule';
 export { COPYWRITING_HEADLINE_4U_MESSAGE } from './headline-4u-message';

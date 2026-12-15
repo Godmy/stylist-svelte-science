@@ -7,6 +7,7 @@ export type { RecipeBusinessModelCanvas } from './business-model-canvas';
 export type { RecipeBuyerPersona } from './buyer-persona';
 export type { RecipeConversionFunnel } from './conversion-funnel';
 export type { RecipeCtaBanner } from './cta-banner';
+export type { RecipeFrameworkGuide } from './framework-guide';
 export type { RecipeFrameworkPanel } from './framework-panel';
 export type { RecipeHero } from './hero';
 export type { RecipeJobsToBeDone } from './jobs-to-be-done';

@@ -4,6 +4,7 @@ export { AnsoffMatrix } from './ansoff-matrix/index';
 export { BcgMatrix } from './bcg-matrix/index';
 export { BusinessModelCanvas } from './business-model-canvas/index';
 export { BuyerPersona } from './buyer-persona/index';
+export { FrameworkGuide } from './framework-guide/index';
 export { JobsToBeDone } from './jobs-to-be-done/index';
 export { LeanCanvas } from './lean-canvas/index';
 export { MarketingMix4p } from './marketing-mix-4p/index';

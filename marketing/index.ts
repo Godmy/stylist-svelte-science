@@ -9,6 +9,7 @@ export {
 	BuyerPersona,
 	ConversionFunnel,
 	CtaBanner,
+	FrameworkGuide,
 	FrameworkPanel,
 	Hero,
 	JobsToBeDone,
@@ -26,12 +27,15 @@ export {
 	ValuePropositionCanvas
 } from './component';
 export {
+	FRAMEWORK_CONTENT_SECTION_KIND,
 	MARKETING_ABTEST_CONFIGURATOR_MESSAGE,
 	MARKETING_ANSOFF_MATRIX_MESSAGE,
 	MARKETING_BCG_MATRIX_MESSAGE,
 	MARKETING_BUSINESS_MODEL_CANVAS_MESSAGE,
 	MARKETING_BUYER_PERSONA_MESSAGE,
+	MARKETING_CONTENT,
 	MARKETING_CONVERSION_FUNNEL_MESSAGE,
+	MARKETING_FRAMEWORK_GUIDE_MESSAGE,
 	MARKETING_JOBS_TO_BE_DONE_MESSAGE,
 	MARKETING_LEAN_CANVAS_MESSAGE,
 	MARKETING_MARKETING_MIX_4P_MESSAGE,
@@ -45,6 +49,10 @@ export {
 	MARKETING_TRAFFIC_ANALYTICS_MESSAGE,
 	MARKETING_USER_BEHAVIOR_METRICS_MESSAGE,
 	MARKETING_VALUE_PROPOSITION_CANVAS_MESSAGE,
+	TOKEN_FRAMEWORK_CONTENT_KIND,
+	TOKEN_FRAMEWORK_CONTENT_LEVEL,
+	TOKEN_FRAMEWORK_CONTENT_SECTION,
+	TOKEN_FRAMEWORK_CONTENT_STATUS,
 	TOKEN_MARKETING_ANSOFF_ZONE,
 	TOKEN_MARKETING_BCG_ZONE,
 	TOKEN_MARKETING_BUSINESS_MODEL_AREA,
@@ -63,8 +71,12 @@ export {
 	TOKEN_TEST
 } from './const';
 export {
+	checkFrameworkContent,
 	createBuyerPersonaCards,
 	createFrameworkCards,
+	createFrameworkContentIndex,
+	createFrameworkContentLibrary,
+	createFrameworkLabelRecord,
 	createFrameworkLabels,
 	createFrameworkScores,
 	createFrameworkTextBlocks,
@@ -72,14 +84,29 @@ export {
 	createMarketingFrameworkBlocks,
 	createPorterForceScores,
 	createSelectionTones,
+	loadFrameworkContent,
 	mergeBcgEntries,
 	mergeFrameworkBlockValues,
-	resolveBcgQuadrant
+	resolveBcgQuadrant,
+	resolveFrameworkContentLocale,
+	resolveFrameworkContentStatus,
+	transformFrameworkContentMarkdown
 } from './function';
 export type {
+	FrameworkContent,
+	FrameworkContentDocument,
+	FrameworkContentEntry,
+	FrameworkContentLibrary,
+	FrameworkContentMeta,
+	FrameworkContentSection,
+	FrameworkContentSource,
 	MarketingBcgProduct,
 	MarketingBuyerPersona,
 	MarketingJobStory,
+	TokenFrameworkContentKind,
+	TokenFrameworkContentLevel,
+	TokenFrameworkContentSection,
+	TokenFrameworkContentStatus,
 	TokenTest
 } from './type';
 export type {
@@ -91,6 +118,7 @@ export type {
 	RecipeBuyerPersona,
 	RecipeConversionFunnel,
 	RecipeCtaBanner,
+	RecipeFrameworkGuide,
 	RecipeFrameworkPanel,
 	RecipeHero,
 	RecipeJobsToBeDone,
@@ -110,6 +138,7 @@ export type {
 	SlotABTestConfigurator,
 	SlotABTestVariant,
 	SlotFrameworkEntries,
+	SlotFrameworkGuide,
 	SlotFrameworkScores,
 	SlotFrameworkText,
 	SlotFunnelStep,

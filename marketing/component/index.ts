@@ -15,6 +15,7 @@ export {
 	BcgMatrix,
 	BusinessModelCanvas,
 	BuyerPersona,
+	FrameworkGuide,
 	JobsToBeDone,
 	LeanCanvas,
 	MarketingMix4p,

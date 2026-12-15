@@ -4,6 +4,7 @@ export { MEDIA_PLANNING_MEDIA_BRIEF_MESSAGE } from './media-brief-message';
 export { MEDIA_PLANNING_MEDIA_BRIEF_RULE } from './media-brief-rule';
 export { MEDIA_PLANNING_MEDIA_FLOWCHART_MESSAGE } from './media-flowchart-message';
 export { MEDIA_PLANNING_MEDIA_MIX_MESSAGE } from './media-mix-message';
+export { MEDIA_PLANNING_CONTENT } from './media-planning-content';
 export { MEDIA_PLANNING_PESO_MODEL_MESSAGE } from './peso-model-message';
 export { MEDIA_PLANNING_POST_CAMPAIGN_ANALYSIS_MESSAGE } from './post-campaign-analysis-message';
 export { MEDIA_PLANNING_RATINGS_CALCULATOR_MESSAGE } from './ratings-calculator-message';

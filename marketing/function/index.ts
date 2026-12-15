@@ -1,7 +1,12 @@
 /** AREA: STYLIST CODER MODEL -> AUTO-GENERATED */
+export { loadFrameworkContent } from './async';
+export { checkFrameworkContent } from './check';
 export {
 	createBuyerPersonaCards,
 	createFrameworkCards,
+	createFrameworkContentIndex,
+	createFrameworkContentLibrary,
+	createFrameworkLabelRecord,
 	createFrameworkLabels,
 	createFrameworkScores,
 	createFrameworkTextBlocks,
@@ -14,4 +19,9 @@ export {
 	mergeBcgEntries,
 	mergeFrameworkBlockValues
 } from './merge';
-export { resolveBcgQuadrant } from './resolve';
+export {
+	resolveBcgQuadrant,
+	resolveFrameworkContentLocale,
+	resolveFrameworkContentStatus
+} from './resolve';
+export { transformFrameworkContentMarkdown } from './transform';
