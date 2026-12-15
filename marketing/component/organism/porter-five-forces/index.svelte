@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MARKETING_CONTENT } from '$stylist/marketing/const/record/marketing-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import ScaleLayout from '$stylist/layout/component/organism/scale-layout/index.svelte';
 	import FrameworkBlock from '$stylist/layout/component/molecule/framework-block/index.svelte';
@@ -11,6 +14,7 @@
 	import type { RecipePorterFiveForces } from '$stylist/marketing/interface/recipe/porter-five-forces';
 
 	let {
+		guide = true,
 		entries,
 		intensity,
 		title,
@@ -47,5 +51,12 @@
 	</RadialLayout>
 	{#if scores.length}
 		<ScaleLayout items={scores} max={5} summaryLabel={t('intensity')} />
+	{/if}
+	{#if guide}
+		<FrameworkGuide
+			library={MARKETING_CONTENT}
+			family="porter-five-forces"
+			labels={createFrameworkLabelRecord(TOKEN_MARKETING_PORTER_ZONE, t)}
+		/>
 	{/if}
 </FrameworkPanel>

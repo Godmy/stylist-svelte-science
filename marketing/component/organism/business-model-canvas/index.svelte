@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MARKETING_CONTENT } from '$stylist/marketing/const/record/marketing-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import CanvasLayout from '$stylist/layout/component/organism/canvas-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_MARKETING_BUSINESS_MODEL_ZONE } from '$stylist/marketing/const/array/business-model-zone';
@@ -9,6 +12,7 @@
 	import type { RecipeBusinessModelCanvas } from '$stylist/marketing/interface/recipe/business-model-canvas';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -36,4 +40,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={MARKETING_CONTENT}
+			family="business-model-canvas"
+			labels={createFrameworkLabelRecord(TOKEN_MARKETING_BUSINESS_MODEL_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

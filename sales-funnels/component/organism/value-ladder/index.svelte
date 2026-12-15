@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { SALES_FUNNELS_CONTENT } from '$stylist/sales-funnels/const/record/sales-funnels-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import PyramidLayout from '$stylist/layout/component/organism/pyramid-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { mergeFrameworkBlockValues } from '$stylist/marketing/function/merge/framework-block-values';
@@ -9,6 +12,7 @@
 	import type { RecipeValueLadder } from '$stylist/sales-funnels/interface/recipe/value-ladder';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -31,4 +35,11 @@
 	class={['sales-funnels-value-ladder', className].filter(Boolean).join(' ')}
 >
 	<PyramidLayout {blocks} direction="down" empty={t('empty')} {block} />
+	{#if guide}
+		<FrameworkGuide
+			library={SALES_FUNNELS_CONTENT}
+			family="value-ladder"
+			labels={createFrameworkLabelRecord(TOKEN_SALES_FUNNELS_VALUE_LADDER_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

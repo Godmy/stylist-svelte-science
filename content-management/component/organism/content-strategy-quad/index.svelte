@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { CONTENT_MANAGEMENT_CONTENT } from '$stylist/content-management/const/record/content-management-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import MatrixLayout from '$stylist/layout/component/organism/matrix-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_CONTENT_MANAGEMENT_CONTENT_STRATEGY_QUAD_ZONE } from '$stylist/content-management/const/array/content-strategy-quad-zone';
@@ -8,6 +11,7 @@
 	import type { RecipeContentStrategyQuad } from '$stylist/content-management/interface/recipe/content-strategy-quad';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -32,4 +36,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={CONTENT_MANAGEMENT_CONTENT}
+			family="content-strategy-quad"
+			labels={createFrameworkLabelRecord(TOKEN_CONTENT_MANAGEMENT_CONTENT_STRATEGY_QUAD_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

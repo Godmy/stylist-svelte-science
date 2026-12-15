@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { CONTENT_MANAGEMENT_CONTENT } from '$stylist/content-management/const/record/content-management-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import StructuredTextEditor from '$stylist/input/component/organism/structured-text-editor/index.svelte';
 	import { createFrameworkTextBlocks } from '$stylist/marketing/function/create/framework-text-blocks';
 	import { TOKEN_CONTENT_MANAGEMENT_EDITORIAL_POLICY_ZONE } from '$stylist/content-management/const/array/editorial-policy-zone';
@@ -9,6 +12,7 @@
 	import type { RecipeEditorialPolicy } from '$stylist/content-management/interface/recipe/editorial-policy';
 
 	let {
+		guide = true,
 		values,
 		onchange,
 		title,
@@ -31,4 +35,11 @@
 	class={['content-management-editorial-policy', className].filter(Boolean).join(' ')}
 >
 	<StructuredTextEditor {blocks} {values} {onchange} label={title ?? t('title')} />
+	{#if guide}
+		<FrameworkGuide
+			library={CONTENT_MANAGEMENT_CONTENT}
+			family="editorial-policy"
+			labels={createFrameworkLabelRecord(TOKEN_CONTENT_MANAGEMENT_EDITORIAL_POLICY_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

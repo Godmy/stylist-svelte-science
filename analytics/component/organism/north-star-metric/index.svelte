@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { ANALYTICS_CONTENT } from '$stylist/analytics/const/record/analytics-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_ANALYTICS_NORTH_STAR_METRIC_ZONE } from '$stylist/analytics/const/array/north-star-metric-zone';
@@ -8,6 +11,7 @@
 	import type { RecipeNorthStarMetric } from '$stylist/analytics/interface/recipe/north-star-metric';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -33,4 +37,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={ANALYTICS_CONTENT}
+			family="north-star-metric"
+			labels={createFrameworkLabelRecord(TOKEN_ANALYTICS_NORTH_STAR_METRIC_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

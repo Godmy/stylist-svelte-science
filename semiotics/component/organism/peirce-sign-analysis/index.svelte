@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { SEMIOTICS_CONTENT } from '$stylist/semiotics/const/record/semiotics-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_SEMIOTICS_PEIRCE_SIGN_ANALYSIS_ZONE } from '$stylist/semiotics/const/array/peirce-sign-analysis-zone';
@@ -8,6 +11,7 @@
 	import type { RecipePeirceSignAnalysis } from '$stylist/semiotics/interface/recipe/peirce-sign-analysis';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -33,4 +37,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={SEMIOTICS_CONTENT}
+			family="peirce-sign-analysis"
+			labels={createFrameworkLabelRecord(TOKEN_SEMIOTICS_PEIRCE_SIGN_ANALYSIS_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

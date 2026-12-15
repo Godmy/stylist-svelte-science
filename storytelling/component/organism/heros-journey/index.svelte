@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { STORYTELLING_CONTENT } from '$stylist/storytelling/const/record/storytelling-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_STORYTELLING_HEROS_JOURNEY_ZONE } from '$stylist/storytelling/const/array/heros-journey-zone';
@@ -8,6 +11,7 @@
 	import type { RecipeHerosJourney } from '$stylist/storytelling/interface/recipe/heros-journey';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -33,4 +37,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={STORYTELLING_CONTENT}
+			family="heros-journey"
+			labels={createFrameworkLabelRecord(TOKEN_STORYTELLING_HEROS_JOURNEY_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

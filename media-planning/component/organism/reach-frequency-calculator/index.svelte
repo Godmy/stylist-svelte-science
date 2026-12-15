@@ -1,5 +1,7 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MEDIA_PLANNING_CONTENT } from '$stylist/media-planning/const/record/media-planning-content';
 	import MetricCalculator from '$stylist/analytics/component/organism/metric-calculator/index.svelte';
 	import { createMetricFields } from '$stylist/analytics/function/create/metric-fields';
 	import { createMetricResults } from '$stylist/analytics/function/create/metric-results';
@@ -10,6 +12,7 @@
 	import type { RecipeReachFrequencyCalculator } from '$stylist/media-planning/interface/recipe/reach-frequency-calculator';
 
 	let {
+		guide = true,
 		values,
 		onchange,
 		title,
@@ -31,4 +34,7 @@
 	class={['media-planning-reach-frequency-calculator', className].filter(Boolean).join(' ')}
 >
 	<MetricCalculator {fields} {results} compute={countReachFrequency} {onchange} />
+	{#if guide}
+		<FrameworkGuide library={MEDIA_PLANNING_CONTENT} family="reach-frequency-calculator" />
+	{/if}
 </FrameworkPanel>

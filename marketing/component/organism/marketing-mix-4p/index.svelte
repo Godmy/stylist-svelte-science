@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MARKETING_CONTENT } from '$stylist/marketing/const/record/marketing-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_MARKETING_MIX_4P_ZONE } from '$stylist/marketing/const/array/marketing-mix-4p-zone';
@@ -8,6 +11,7 @@
 	import type { RecipeMarketingMix4p } from '$stylist/marketing/interface/recipe/marketing-mix-4p';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -31,4 +35,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={MARKETING_CONTENT}
+			family="marketing-mix-4p"
+			labels={createFrameworkLabelRecord(TOKEN_MARKETING_MIX_4P_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

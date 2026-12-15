@@ -69,3 +69,56 @@ The other framework domains reuse the same pieces from `marketing` (`FrameworkPa
 Calculators keep inputs and output formats in `const/preset/*-metric`, labels in the message
 catalog and the arithmetic in a pure `function/count/*`, so the numbers are unit-tested apart
 from the markup.
+
+## Content: reference and practice
+
+Every component of the module carries notes about its method on disk, next to the code. The
+facts are language-neutral; the text is one Markdown file per language:
+
+```text
+<domain>/data/json/<family>-content/index.json      facts: kind, status, dates, level, tags, origin, sources, related
+<domain>/data/md/<family>-content-en/index.md       English text (required, the fallback)
+<domain>/data/md/<family>-content-ru/index.md       Russian text
+<domain>/data/md/<family>-content-pt-br/index.md    any other language: add a directory, nothing to register
+```
+
+| Field of `index.json` | Meaning                                                                                |
+| --------------------- | -------------------------------------------------------------------------------------- |
+| `id`                  | address of the component, `<domain>/component/organism/<family>`                       |
+| `kind`                | `reference` (explains the method), `practice` (helps apply it) or both                 |
+| `status`              | `draft` (written, not checked by an expert), `reviewed`, `outdated`                    |
+| `version`, `updated`  | content version and ISO date of the last change                                        |
+| `reviewAfter`         | ISO date after which the content counts as `outdated` until someone checks it again    |
+| `level`, `tags`       | `basic`, `intermediate` or `advanced`; free tags for search                            |
+| `origin`, `sources`   | author and year of the method; published works the text relies on (title, author, url) |
+| `related`             | addresses of related components, in this or other domains                              |
+
+The Markdown file starts with `# Title` and a summary paragraph. Sections are `## Heading {#id}`:
+headings are translated, ids are not. Standard ids are `use` and `limits` (reference), `steps`,
+`example` and `checklist` (practice); any other id becomes a section of its own, so a language
+can add notes without touching code. In `example`, `- zoneId: text` lines are values of the
+framework's zones and are shown with the zone labels of the current language.
+
+```mermaid
+flowchart LR
+	json["data/json/*-content/index.json"] --> library["const/record/<domain>-content"]
+	md["data/md/*-content-<locale>/index.md"] --> library
+	library --> load["function/async/framework-content"]
+	locale["LocaleProvider: locale → language → fallback → en"] --> load
+	load --> parse["function/transform/framework-content-markdown"]
+	parse --> guide["marketing/FrameworkGuide"]
+	library --> index["function/create/framework-content-index"]
+	guide --> frameworks["every framework (guide={false} hides it)"]
+```
+
+- `FrameworkGuide` renders the notes as a disclosure under every framework, in the current
+  locale, with status, level, author, update date, the languages on disk and the sources.
+- `createFrameworkContentIndex` lists a domain's content with the status effective today
+  (`outdated` once `reviewAfter` has passed), for catalogues and search.
+- `checkFrameworkContent` is the completeness rule; `test/unit/<domain>-content` runs it in
+  every domain: each component has facts and `en`/`ru` text, required sections exist, example
+  keys are zones, related addresses are well-formed. The files on disk are therefore the
+  current state, and a stale or missing piece fails the tests.
+
+All content was written on 2026-12-15 with `status: draft` and `reviewAfter: 2027-12-15`; set
+`reviewed` after an expert check.

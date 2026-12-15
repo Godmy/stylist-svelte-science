@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MARKETING_CONTENT } from '$stylist/marketing/const/record/marketing-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import MatrixLayout from '$stylist/layout/component/organism/matrix-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { mergeBcgEntries } from '$stylist/marketing/function/merge/bcg-entries';
@@ -9,6 +12,7 @@
 	import type { RecipeBcgMatrix } from '$stylist/marketing/interface/recipe/bcg-matrix';
 
 	let {
+		guide = true,
 		entries,
 		products = [],
 		shareThreshold = 1,
@@ -43,4 +47,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={MARKETING_CONTENT}
+			family="bcg-matrix"
+			labels={createFrameworkLabelRecord(TOKEN_MARKETING_BCG_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

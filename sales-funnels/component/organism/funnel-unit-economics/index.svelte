@@ -1,5 +1,7 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { SALES_FUNNELS_CONTENT } from '$stylist/sales-funnels/const/record/sales-funnels-content';
 	import MetricCalculator from '$stylist/analytics/component/organism/metric-calculator/index.svelte';
 	import { createMetricFields } from '$stylist/analytics/function/create/metric-fields';
 	import { createMetricResults } from '$stylist/analytics/function/create/metric-results';
@@ -10,6 +12,7 @@
 	import type { RecipeFunnelUnitEconomics } from '$stylist/sales-funnels/interface/recipe/funnel-unit-economics';
 
 	let {
+		guide = true,
 		values,
 		onchange,
 		title,
@@ -31,4 +34,7 @@
 	class={['sales-funnels-funnel-unit-economics', className].filter(Boolean).join(' ')}
 >
 	<MetricCalculator {fields} {results} compute={countFunnelUnitEconomics} {onchange} />
+	{#if guide}
+		<FrameworkGuide library={SALES_FUNNELS_CONTENT} family="funnel-unit-economics" />
+	{/if}
 </FrameworkPanel>

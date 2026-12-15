@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { MARKETING_CONTENT } from '$stylist/marketing/const/record/marketing-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import MatrixLayout from '$stylist/layout/component/organism/matrix-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_MARKETING_SWOT_ZONE } from '$stylist/marketing/const/array/swot-zone';
@@ -7,7 +10,14 @@
 	import { useMessage } from '$stylist/localization/function/hook/use-message';
 	import type { RecipeSwotAnalysis } from '$stylist/marketing/interface/recipe/swot-analysis';
 
-	let { entries, title, description, block, class: className = '' }: RecipeSwotAnalysis = $props();
+	let {
+		guide = true,
+		entries,
+		title,
+		description,
+		block,
+		class: className = ''
+	}: RecipeSwotAnalysis = $props();
 	const t = useMessage(MARKETING_SWOT_ANALYSIS_MESSAGE);
 	const blocks = $derived(
 		createMarketingFrameworkBlocks(TOKEN_MARKETING_SWOT_ZONE, entries, t, {
@@ -32,4 +42,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={MARKETING_CONTENT}
+			family="swot-analysis"
+			labels={createFrameworkLabelRecord(TOKEN_MARKETING_SWOT_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

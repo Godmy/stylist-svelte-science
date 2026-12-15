@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { BRAND_MANAGEMENT_CONTENT } from '$stylist/brand-management/const/record/brand-management-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import MatrixLayout from '$stylist/layout/component/organism/matrix-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { createSelectionTones } from '$stylist/marketing/function/create/selection-tones';
@@ -9,6 +12,7 @@
 	import type { RecipeBrandArchetypes } from '$stylist/brand-management/interface/recipe/brand-archetypes';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -39,4 +43,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={BRAND_MANAGEMENT_CONTENT}
+			family="brand-archetypes"
+			labels={createFrameworkLabelRecord(TOKEN_BRAND_MANAGEMENT_BRAND_ARCHETYPES_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { ANALYTICS_CONTENT } from '$stylist/analytics/const/record/analytics-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import FlowLayout from '$stylist/layout/component/organism/flow-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { mergeFrameworkBlockValues } from '$stylist/marketing/function/merge/framework-block-values';
@@ -9,6 +12,7 @@
 	import type { RecipeAarrrMetrics } from '$stylist/analytics/interface/recipe/aarrr-metrics';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -31,4 +35,11 @@
 	class={['analytics-aarrr-metrics', className].filter(Boolean).join(' ')}
 >
 	<FlowLayout {blocks} variant="funnel" empty={t('empty')} {block} />
+	{#if guide}
+		<FrameworkGuide
+			library={ANALYTICS_CONTENT}
+			family="aarrr-metrics"
+			labels={createFrameworkLabelRecord(TOKEN_ANALYTICS_AARRR_METRICS_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

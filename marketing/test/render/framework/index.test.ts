@@ -74,7 +74,8 @@ describe('marketing story contracts', () => {
 	});
 	const frameworks = Object.entries(stories).filter(
 		([path]) =>
-			path.includes('/organism/') && !/abtest|test-results|traffic|user-behavior/.test(path)
+			path.includes('/organism/') &&
+			!/abtest|test-results|traffic|user-behavior|framework-guide/.test(path)
 	);
 	it('covers the thirteen frameworks', () => expect(frameworks).toHaveLength(13));
 	it.each(frameworks)('%s mounts every preset', async (path, story) => {

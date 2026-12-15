@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { BRAND_MANAGEMENT_CONTENT } from '$stylist/brand-management/const/record/brand-management-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import RadialLayout from '$stylist/layout/component/organism/radial-layout/index.svelte';
 	import { createMarketingFrameworkBlocks } from '$stylist/marketing/function/create/framework-blocks';
 	import { TOKEN_BRAND_MANAGEMENT_GAD_4D_BRANDING_ZONE } from '$stylist/brand-management/const/array/gad-4d-branding-zone';
@@ -8,6 +11,7 @@
 	import type { RecipeGad4dBranding } from '$stylist/brand-management/interface/recipe/gad-4d-branding';
 
 	let {
+		guide = true,
 		entries,
 		title,
 		description,
@@ -33,4 +37,11 @@
 		empty={t('empty')}
 		{block}
 	/>
+	{#if guide}
+		<FrameworkGuide
+			library={BRAND_MANAGEMENT_CONTENT}
+			family="gad-4d-branding"
+			labels={createFrameworkLabelRecord(TOKEN_BRAND_MANAGEMENT_GAD_4D_BRANDING_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>

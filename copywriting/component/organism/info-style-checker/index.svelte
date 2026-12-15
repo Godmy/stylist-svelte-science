@@ -1,5 +1,8 @@
 <script lang="ts">
 	import FrameworkPanel from '$stylist/marketing/component/molecule/framework-panel/index.svelte';
+	import FrameworkGuide from '$stylist/marketing/component/organism/framework-guide/index.svelte';
+	import { COPYWRITING_CONTENT } from '$stylist/copywriting/const/record/copywriting-content';
+	import { createFrameworkLabelRecord } from '$stylist/marketing/function/create/framework-label-record';
 	import StructuredTextEditor from '$stylist/input/component/organism/structured-text-editor/index.svelte';
 	import { createFrameworkTextBlocks } from '$stylist/marketing/function/create/framework-text-blocks';
 	import { TOKEN_COPYWRITING_INFO_STYLE_CHECKER_ZONE } from '$stylist/copywriting/const/array/info-style-checker-zone';
@@ -9,6 +12,7 @@
 	import type { RecipeInfoStyleChecker } from '$stylist/copywriting/interface/recipe/info-style-checker';
 
 	let {
+		guide = true,
 		values,
 		onchange,
 		title,
@@ -31,4 +35,11 @@
 	class={['copywriting-info-style-checker', className].filter(Boolean).join(' ')}
 >
 	<StructuredTextEditor {blocks} {values} {onchange} label={title ?? t('title')} />
+	{#if guide}
+		<FrameworkGuide
+			library={COPYWRITING_CONTENT}
+			family="info-style-checker"
+			labels={createFrameworkLabelRecord(TOKEN_COPYWRITING_INFO_STYLE_CHECKER_ZONE, t)}
+		/>
+	{/if}
 </FrameworkPanel>
