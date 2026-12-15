@@ -1,0 +1,32 @@
+{
+	"id": "visual-design/component/organism/layout-grid",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"grid",
+		"layout",
+		"calculator"
+	],
+	"origin": {
+		"author": "Josef Müller-Brockmann",
+		"year": 1981
+	},
+	"sources": [
+		{
+			"title": "Grid Systems in Graphic Design",
+			"author": "Josef Müller-Brockmann",
+			"year": 1981
+		}
+	],
+	"related": [
+		"visual-design/component/organism/type-scale",
+		"visual-design/component/organism/visual-hierarchy-audit"
+	]
+}

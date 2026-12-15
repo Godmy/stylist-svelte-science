@@ -1,0 +1,32 @@
+{
+	"id": "copywriting/component/organism/lead-types",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"copywriting",
+		"lead",
+		"sales letter"
+	],
+	"origin": {
+		"author": "Michael Masterson, John Forde",
+		"year": 2011
+	},
+	"sources": [
+		{
+			"title": "Great Leads: The Six Easiest Ways to Start Any Sales Message",
+			"author": "Michael Masterson, John Forde",
+			"year": 2011
+		}
+	],
+	"related": [
+		"copywriting/component/organism/schwartz-awareness-levels",
+		"copywriting/component/organism/sales-page-structure"
+	]
+}

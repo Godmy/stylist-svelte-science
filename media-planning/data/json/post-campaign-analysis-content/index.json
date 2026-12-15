@@ -1,0 +1,26 @@
+{
+	"id": "media-planning/component/organism/post-campaign-analysis",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"post-campaign",
+		"evaluation",
+		"kpi"
+	],
+	"sources": [
+		{
+			"title": "Advertising Media Planning",
+			"author": "Jack Z. Sissors, Roger B. Baron"
+		}
+	],
+	"related": [
+		"media-planning/component/organism/media-brief",
+		"media-planning/component/organism/media-mix"
+	]
+}

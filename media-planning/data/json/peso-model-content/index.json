@@ -1,0 +1,31 @@
+{
+	"id": "media-planning/component/organism/peso-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"pr",
+		"channels",
+		"communications"
+	],
+	"origin": {
+		"author": "Gini Dietrich",
+		"year": 2014
+	},
+	"sources": [
+		{
+			"title": "Spin Sucks",
+			"author": "Gini Dietrich",
+			"year": 2014
+		}
+	],
+	"related": [
+		"media-planning/component/organism/media-mix"
+	]
+}

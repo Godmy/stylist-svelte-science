@@ -1,0 +1,28 @@
+{
+	"id": "marketing/component/organism/traffic-analytics",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"web analytics",
+		"traffic",
+		"acquisition"
+	],
+	"sources": [
+		{
+			"title": "Web Analytics 2.0",
+			"author": "Avinash Kaushik",
+			"year": 2009
+		}
+	],
+	"related": [
+		"marketing/component/organism/user-behavior-metrics",
+		"analytics/component/organism/aarrr-metrics"
+	]
+}

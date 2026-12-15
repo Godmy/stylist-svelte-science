@@ -1,0 +1,27 @@
+{
+	"id": "content-management/component/organism/content-plan",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"content plan",
+		"planning"
+	],
+	"sources": [
+		{
+			"title": "Epic Content Marketing",
+			"author": "Joe Pulizzi",
+			"year": 2013
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-calendar",
+		"content-management/component/organism/content-rubricator",
+		"content-management/component/organism/hero-hub-help"
+	]
+}

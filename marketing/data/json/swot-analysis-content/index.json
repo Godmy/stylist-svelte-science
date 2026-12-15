@@ -1,0 +1,28 @@
+{
+	"id": "marketing/component/organism/swot-analysis",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"strategy",
+		"analysis",
+		"planning"
+	],
+	"sources": [
+		{
+			"title": "Business Policy: Text and Cases",
+			"author": "Edmund P. Learned, C. Roland Christensen, Kenneth R. Andrews, William D. Guth",
+			"year": 1965
+		}
+	],
+	"related": [
+		"marketing/component/organism/pestle-analysis",
+		"marketing/component/organism/porter-five-forces"
+	]
+}

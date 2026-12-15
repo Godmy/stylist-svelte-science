@@ -1,0 +1,25 @@
+{
+	"id": "copywriting/component/organism/fab-formula",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"formula"
+	],
+	"sources": [
+		{
+			"title": "FAB selling technique (sales training practice)"
+		}
+	],
+	"related": [
+		"copywriting/component/organism/unique-selling-proposition",
+		"copywriting/component/organism/aida-formula"
+	]
+}

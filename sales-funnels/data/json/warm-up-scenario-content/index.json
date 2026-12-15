@@ -1,0 +1,28 @@
+{
+	"id": "sales-funnels/component/organism/warm-up-scenario",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"funnel",
+		"automation",
+		"launch",
+		"content"
+	],
+	"sources": [
+		{
+			"title": "Launch",
+			"author": "Jeff Walker",
+			"year": 2014
+		}
+	],
+	"related": [
+		"sales-funnels/component/organism/email-sequence",
+		"sales-funnels/component/organism/product-launch-formula"
+	]
+}

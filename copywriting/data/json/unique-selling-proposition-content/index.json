@@ -1,0 +1,32 @@
+{
+	"id": "copywriting/component/organism/unique-selling-proposition",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"positioning",
+		"offer"
+	],
+	"origin": {
+		"author": "Rosser Reeves",
+		"year": 1961
+	},
+	"sources": [
+		{
+			"title": "Reality in Advertising",
+			"author": "Rosser Reeves",
+			"year": 1961
+		}
+	],
+	"related": [
+		"copywriting/component/organism/offer-builder",
+		"brand-management/component/organism/brand-platform"
+	]
+}

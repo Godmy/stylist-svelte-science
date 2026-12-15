@@ -1,0 +1,35 @@
+{
+	"id": "education/component/organism/kirkpatrick-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"training evaluation",
+		"roi"
+	],
+	"origin": {
+		"author": "Donald L. Kirkpatrick",
+		"year": 1959
+	},
+	"sources": [
+		{
+			"title": "Evaluating Training Programs: The Four Levels",
+			"author": "Donald L. Kirkpatrick",
+			"year": 1994
+		},
+		{
+			"title": "Kirkpatrick’s Four Levels of Training Evaluation",
+			"author": "James D. Kirkpatrick, Wendy Kayser Kirkpatrick",
+			"year": 2016
+		}
+	],
+	"related": [
+		"education/component/organism/addie-model"
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"id": "brand-management/component/organism/gad-4d-branding",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"brand",
+		"positioning",
+		"meaning"
+	],
+	"origin": {
+		"author": "Thomas Gad",
+		"year": 2000
+	},
+	"sources": [
+		{
+			"title": "4-D Branding: Cracking the Corporate Code of the Network Economy",
+			"author": "Thomas Gad",
+			"year": 2000
+		}
+	],
+	"related": [
+		"brand-management/component/organism/gad-brand-code",
+		"brand-management/component/organism/brand-platform"
+	]
+}

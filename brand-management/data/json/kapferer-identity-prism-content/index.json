@@ -1,0 +1,30 @@
+{
+	"id": "brand-management/component/organism/kapferer-identity-prism",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"brand identity",
+		"positioning"
+	],
+	"origin": {
+		"author": "Jean-Noël Kapferer",
+		"year": 1992
+	},
+	"sources": [
+		{
+			"title": "The New Strategic Brand Management",
+			"author": "Jean-Noël Kapferer"
+		}
+	],
+	"related": [
+		"brand-management/component/organism/keller-brand-pyramid",
+		"brand-management/component/organism/brand-archetypes"
+	]
+}

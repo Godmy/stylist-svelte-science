@@ -1,0 +1,31 @@
+{
+	"id": "education/component/organism/gagne-nine-events",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"lesson design",
+		"pedagogy"
+	],
+	"origin": {
+		"author": "Robert M. Gagné",
+		"year": 1965
+	},
+	"sources": [
+		{
+			"title": "The Conditions of Learning",
+			"author": "Robert M. Gagné",
+			"year": 1965
+		}
+	],
+	"related": [
+		"education/component/organism/bloom-taxonomy",
+		"education/component/organism/addie-model"
+	]
+}

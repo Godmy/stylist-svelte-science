@@ -1,0 +1,32 @@
+{
+	"id": "content-management/component/organism/content-audit",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"content audit",
+		"quality",
+		"seo"
+	],
+	"sources": [
+		{
+			"title": "Content Strategy for the Web",
+			"author": "Kristina Halvorson, Melissa Rach",
+			"year": 2012
+		},
+		{
+			"title": "Content Audits and Inventories",
+			"author": "Paula Land",
+			"year": 2014
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-strategy-quad",
+		"content-management/component/organism/content-taxonomy"
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"id": "analytics/component/organism/unit-economics",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"unit economics",
+		"ltv",
+		"cac",
+		"calculator"
+	],
+	"sources": [
+		{
+			"title": "Lean Analytics",
+			"author": "Alistair Croll, Benjamin Yoskovitz",
+			"year": 2013
+		}
+	],
+	"related": [
+		"analytics/component/organism/aarrr-metrics",
+		"sales-funnels/component/organism/funnel-unit-economics"
+	]
+}

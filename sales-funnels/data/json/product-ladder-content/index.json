@@ -1,0 +1,29 @@
+{
+	"id": "sales-funnels/component/organism/product-ladder",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"funnel",
+		"pricing",
+		"product line"
+	],
+	"sources": [
+		{
+			"title": "DotCom Secrets",
+			"author": "Russell Brunson",
+			"year": 2015
+		}
+	],
+	"related": [
+		"sales-funnels/component/organism/value-ladder",
+		"sales-funnels/component/organism/funnel-map",
+		"copywriting/component/organism/offer-builder"
+	]
+}

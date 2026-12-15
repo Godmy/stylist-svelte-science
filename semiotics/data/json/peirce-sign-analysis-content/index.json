@@ -1,0 +1,36 @@
+{
+	"id": "semiotics/component/organism/peirce-sign-analysis",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"sign",
+		"meaning",
+		"brand",
+		"semiotics"
+	],
+	"origin": {
+		"author": "Charles Sanders Peirce"
+	},
+	"sources": [
+		{
+			"title": "Collected Papers of Charles Sanders Peirce",
+			"author": "Charles Sanders Peirce",
+			"year": 1931
+		},
+		{
+			"title": "Semiotics: The Basics",
+			"author": "Daniel Chandler",
+			"year": 2002
+		}
+	],
+	"related": [
+		"semiotics/component/organism/greimas-semiotic-square"
+	]
+}

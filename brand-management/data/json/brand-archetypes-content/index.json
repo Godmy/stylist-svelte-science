@@ -1,0 +1,33 @@
+{
+	"id": "brand-management/component/organism/brand-archetypes",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"archetype",
+		"brand personality",
+		"storytelling"
+	],
+	"origin": {
+		"author": "Margaret Mark, Carol S. Pearson",
+		"year": 2001
+	},
+	"sources": [
+		{
+			"title": "The Hero and the Outlaw",
+			"author": "Margaret Mark, Carol S. Pearson",
+			"year": 2001
+		}
+	],
+	"related": [
+		"brand-management/component/organism/kapferer-identity-prism",
+		"brand-management/component/organism/tone-of-voice",
+		"storytelling/component/organism/heros-journey"
+	]
+}

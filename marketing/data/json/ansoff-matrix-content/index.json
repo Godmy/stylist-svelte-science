@@ -1,0 +1,33 @@
+{
+	"id": "marketing/component/organism/ansoff-matrix",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"strategy",
+		"growth",
+		"product",
+		"market"
+	],
+	"origin": {
+		"author": "H. Igor Ansoff",
+		"year": 1957
+	},
+	"sources": [
+		{
+			"title": "Strategies for Diversification",
+			"author": "H. Igor Ansoff",
+			"year": 1957
+		}
+	],
+	"related": [
+		"marketing/component/organism/bcg-matrix",
+		"marketing/component/organism/swot-analysis"
+	]
+}

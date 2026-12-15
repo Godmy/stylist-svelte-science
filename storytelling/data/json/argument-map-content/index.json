@@ -1,0 +1,31 @@
+{
+	"id": "storytelling/component/organism/argument-map",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"argumentation",
+		"logic",
+		"persuasion"
+	],
+	"origin": {
+		"author": "Stephen Toulmin (argument model)",
+		"year": 1958
+	},
+	"sources": [
+		{
+			"title": "The Uses of Argument",
+			"author": "Stephen Toulmin",
+			"year": 1958
+		}
+	],
+	"related": [
+		"storytelling/component/organism/story-brand"
+	]
+}

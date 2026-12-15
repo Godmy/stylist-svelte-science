@@ -1,0 +1,28 @@
+{
+	"id": "analytics/component/organism/ab-test-plan",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "advanced",
+	"tags": [
+		"experiment",
+		"sample size",
+		"calculator"
+	],
+	"sources": [
+		{
+			"title": "Trustworthy Online Controlled Experiments",
+			"author": "Ron Kohavi, Diane Tang, Ya Xu",
+			"year": 2020
+		}
+	],
+	"related": [
+		"marketing/component/organism/abtest-configurator",
+		"marketing/component/organism/test-results-viewer"
+	]
+}

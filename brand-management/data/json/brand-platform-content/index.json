@@ -1,0 +1,32 @@
+{
+	"id": "brand-management/component/organism/brand-platform",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"brand platform",
+		"strategy",
+		"positioning"
+	],
+	"sources": [
+		{
+			"title": "Strategic Brand Management",
+			"author": "Kevin Lane Keller"
+		},
+		{
+			"title": "Designing Brand Identity",
+			"author": "Alina Wheeler"
+		}
+	],
+	"related": [
+		"brand-management/component/organism/gad-brand-code",
+		"brand-management/component/organism/brand-wheel",
+		"brand-management/component/organism/tone-of-voice"
+	]
+}

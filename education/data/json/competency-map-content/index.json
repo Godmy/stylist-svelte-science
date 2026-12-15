@@ -1,0 +1,27 @@
+{
+	"id": "education/component/organism/competency-map",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"competencies",
+		"skills",
+		"development"
+	],
+	"sources": [
+		{
+			"title": "Competence at Work",
+			"author": "Lyle M. Spencer, Signe M. Spencer",
+			"year": 1993
+		}
+	],
+	"related": [
+		"education/component/organism/bloom-taxonomy",
+		"education/component/organism/kirkpatrick-model"
+	]
+}

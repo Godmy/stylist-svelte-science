@@ -1,0 +1,36 @@
+{
+	"id": "education/component/organism/addie-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"instructional design",
+		"process"
+	],
+	"origin": {
+		"author": "Florida State University for the U.S. Army",
+		"year": 1975
+	},
+	"sources": [
+		{
+			"title": "Interservice Procedures for Instructional Systems Development",
+			"author": "Robert K. Branson et al., Florida State University",
+			"year": 1975
+		},
+		{
+			"title": "Instructional Design: The ADDIE Approach",
+			"author": "Robert Maribe Branch",
+			"year": 2009
+		}
+	],
+	"related": [
+		"education/component/organism/sam-model",
+		"education/component/organism/kirkpatrick-model"
+	]
+}

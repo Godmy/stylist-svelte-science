@@ -1,0 +1,27 @@
+{
+	"id": "content-management/component/organism/content-workflow",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"workflow",
+		"production",
+		"kanban"
+	],
+	"sources": [
+		{
+			"title": "Content Strategy for the Web",
+			"author": "Kristina Halvorson, Melissa Rach",
+			"year": 2012
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-calendar",
+		"content-management/component/organism/content-strategy-quad"
+	]
+}

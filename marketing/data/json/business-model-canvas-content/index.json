@@ -1,0 +1,32 @@
+{
+	"id": "marketing/component/organism/business-model-canvas",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"business model",
+		"strategy",
+		"startup"
+	],
+	"origin": {
+		"author": "Alexander Osterwalder, Yves Pigneur",
+		"year": 2010
+	},
+	"sources": [
+		{
+			"title": "Business Model Generation",
+			"author": "Alexander Osterwalder, Yves Pigneur",
+			"year": 2010
+		}
+	],
+	"related": [
+		"marketing/component/organism/lean-canvas",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

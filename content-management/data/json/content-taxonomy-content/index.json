@@ -1,0 +1,28 @@
+{
+	"id": "content-management/component/organism/content-taxonomy",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"taxonomy",
+		"information architecture",
+		"metadata"
+	],
+	"sources": [
+		{
+			"title": "Information Architecture for the Web and Beyond",
+			"author": "Louis Rosenfeld, Peter Morville, Jorge Arango",
+			"year": 2015
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-model",
+		"content-management/component/organism/content-rubricator"
+	]
+}

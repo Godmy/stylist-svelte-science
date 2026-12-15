@@ -1,0 +1,31 @@
+{
+	"id": "content-management/component/organism/content-strategy-quad",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"content strategy",
+		"governance"
+	],
+	"origin": {
+		"author": "Kristina Halvorson, Brain Traffic"
+	},
+	"sources": [
+		{
+			"title": "Content Strategy for the Web",
+			"author": "Kristina Halvorson, Melissa Rach",
+			"year": 2012
+		}
+	],
+	"related": [
+		"content-management/component/organism/editorial-policy",
+		"content-management/component/organism/content-workflow",
+		"content-management/component/organism/content-model"
+	]
+}

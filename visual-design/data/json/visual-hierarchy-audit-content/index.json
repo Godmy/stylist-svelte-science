@@ -1,0 +1,35 @@
+{
+	"id": "visual-design/component/organism/visual-hierarchy-audit",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"visual hierarchy",
+		"audit",
+		"design principles"
+	],
+	"sources": [
+		{
+			"title": "The Non-Designer’s Design Book",
+			"author": "Robin Williams",
+			"year": 1994
+		},
+		{
+			"title": "Visual Hierarchy in UX",
+			"author": "Aurora Harley, Nielsen Norman Group",
+			"year": 2021,
+			"url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+		}
+	],
+	"related": [
+		"visual-design/component/organism/type-scale",
+		"visual-design/component/organism/layout-grid",
+		"ux/component/organism/nielsen-heuristics-audit"
+	]
+}

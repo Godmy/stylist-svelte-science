@@ -1,0 +1,27 @@
+{
+	"id": "copywriting/component/organism/copywriting-brief",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"brief",
+		"process"
+	],
+	"sources": [
+		{
+			"title": "The Copywriter’s Handbook",
+			"author": "Robert W. Bly"
+		}
+	],
+	"related": [
+		"copywriting/component/organism/info-style-checker",
+		"copywriting/component/organism/unique-selling-proposition",
+		"media-planning/component/organism/media-brief"
+	]
+}

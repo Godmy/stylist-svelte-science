@@ -1,0 +1,38 @@
+{
+	"id": "analytics/component/organism/aarrr-metrics",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"product metrics",
+		"growth",
+		"funnel"
+	],
+	"origin": {
+		"author": "Dave McClure",
+		"year": 2007
+	},
+	"sources": [
+		{
+			"title": "Startup Metrics for Pirates: AARRR!",
+			"author": "Dave McClure",
+			"year": 2007
+		},
+		{
+			"title": "Lean Analytics",
+			"author": "Alistair Croll, Benjamin Yoskovitz",
+			"year": 2013
+		}
+	],
+	"related": [
+		"analytics/component/organism/north-star-metric",
+		"analytics/component/organism/unit-economics",
+		"marketing/component/organism/traffic-analytics"
+	]
+}

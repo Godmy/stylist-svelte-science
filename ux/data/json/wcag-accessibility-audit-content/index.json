@@ -1,0 +1,32 @@
+{
+	"id": "ux/component/organism/wcag-accessibility-audit",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"accessibility",
+		"wcag",
+		"audit"
+	],
+	"origin": {
+		"author": "W3C Web Accessibility Initiative",
+		"year": 2023
+	},
+	"sources": [
+		{
+			"title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+			"author": "W3C",
+			"year": 2023,
+			"url": "https://www.w3.org/TR/WCAG22/"
+		}
+	],
+	"related": [
+		"ux/component/organism/nielsen-heuristics-audit"
+	]
+}

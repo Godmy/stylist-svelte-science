@@ -1,0 +1,34 @@
+{
+	"id": "analytics/component/organism/north-star-metric",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"product metrics",
+		"strategy"
+	],
+	"origin": {
+		"author": "Sean Ellis; Amplitude North Star Playbook"
+	},
+	"sources": [
+		{
+			"title": "Hacking Growth",
+			"author": "Sean Ellis, Morgan Brown",
+			"year": 2017
+		},
+		{
+			"title": "The North Star Playbook",
+			"author": "Amplitude",
+			"year": 2019
+		}
+	],
+	"related": [
+		"analytics/component/organism/aarrr-metrics"
+	]
+}

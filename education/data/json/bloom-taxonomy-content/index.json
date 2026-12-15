@@ -1,0 +1,36 @@
+{
+	"id": "education/component/organism/bloom-taxonomy",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"learning objectives",
+		"assessment",
+		"pedagogy"
+	],
+	"origin": {
+		"author": "Benjamin S. Bloom, 1956; revised by Lorin W. Anderson, David R. Krathwohl, 2001"
+	},
+	"sources": [
+		{
+			"title": "Taxonomy of Educational Objectives",
+			"author": "Benjamin S. Bloom (ed.)",
+			"year": 1956
+		},
+		{
+			"title": "A Taxonomy for Learning, Teaching, and Assessing",
+			"author": "Lorin W. Anderson, David R. Krathwohl (eds.)",
+			"year": 2001
+		}
+	],
+	"related": [
+		"education/component/organism/gagne-nine-events",
+		"education/component/organism/competency-map"
+	]
+}

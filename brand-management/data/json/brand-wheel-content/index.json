@@ -1,0 +1,25 @@
+{
+	"id": "brand-management/component/organism/brand-wheel",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"brand essence",
+		"positioning"
+	],
+	"sources": [
+		{
+			"title": "Brand wheel (agency practice, e.g. Bates Worldwide, Unilever)"
+		}
+	],
+	"related": [
+		"brand-management/component/organism/brand-platform",
+		"brand-management/component/organism/keller-brand-pyramid"
+	]
+}

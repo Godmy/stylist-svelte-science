@@ -1,0 +1,32 @@
+{
+	"id": "content-management/component/organism/hero-hub-help",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"content strategy",
+		"video",
+		"channels"
+	],
+	"origin": {
+		"author": "Google / YouTube",
+		"year": 2014
+	},
+	"sources": [
+		{
+			"title": "YouTube Creator Playbook for Brands",
+			"author": "Google",
+			"year": 2014
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-matrix",
+		"content-management/component/organism/content-plan"
+	]
+}

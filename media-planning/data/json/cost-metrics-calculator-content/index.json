@@ -1,0 +1,28 @@
+{
+	"id": "media-planning/component/organism/cost-metrics-calculator",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"cpm",
+		"cpc",
+		"cpa",
+		"calculator"
+	],
+	"sources": [
+		{
+			"title": "Advertising Media Planning",
+			"author": "Jack Z. Sissors, Roger B. Baron"
+		}
+	],
+	"related": [
+		"media-planning/component/organism/ratings-calculator",
+		"sales-funnels/component/organism/funnel-unit-economics"
+	]
+}

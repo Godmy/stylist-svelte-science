@@ -1,0 +1,30 @@
+{
+	"id": "chemistry/component/organism/periodic-element-detail-card",
+	"kind": [
+		"reference"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"element",
+		"properties",
+		"chemistry"
+	],
+	"sources": [
+		{
+			"title": "IUPAC Periodic Table of the Elements",
+			"author": "International Union of Pure and Applied Chemistry",
+			"url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+		},
+		{
+			"title": "CRC Handbook of Chemistry and Physics",
+			"author": "John R. Rumble (ed.)"
+		}
+	],
+	"related": [
+		"chemistry/component/organism/periodic-element-table"
+	]
+}

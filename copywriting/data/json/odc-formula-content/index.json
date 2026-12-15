@@ -1,0 +1,24 @@
+{
+	"id": "copywriting/component/organism/odc-formula",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"formula"
+	],
+	"sources": [
+		{
+			"title": "ODC formula (direct-response copywriting practice)"
+		}
+	],
+	"related": [
+		"copywriting/component/organism/offer-builder",
+		"copywriting/component/organism/aida-formula"
+	]
+}

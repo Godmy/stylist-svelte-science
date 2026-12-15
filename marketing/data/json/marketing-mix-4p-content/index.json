@@ -1,0 +1,32 @@
+{
+	"id": "marketing/component/organism/marketing-mix-4p",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"marketing mix",
+		"product",
+		"pricing"
+	],
+	"origin": {
+		"author": "E. Jerome McCarthy",
+		"year": 1960
+	},
+	"sources": [
+		{
+			"title": "Basic Marketing: A Managerial Approach",
+			"author": "E. Jerome McCarthy",
+			"year": 1960
+		}
+	],
+	"related": [
+		"marketing/component/organism/marketing-mix-7p",
+		"marketing/component/organism/stp-segmentation"
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"id": "marketing/component/organism/pestle-analysis",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"strategy",
+		"environment",
+		"analysis"
+	],
+	"origin": {
+		"author": "Francis J. Aguilar",
+		"year": 1967
+	},
+	"sources": [
+		{
+			"title": "Scanning the Business Environment",
+			"author": "Francis J. Aguilar",
+			"year": 1967
+		}
+	],
+	"related": [
+		"marketing/component/organism/swot-analysis",
+		"marketing/component/organism/porter-five-forces"
+	]
+}

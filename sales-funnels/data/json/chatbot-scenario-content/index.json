@@ -1,0 +1,27 @@
+{
+	"id": "sales-funnels/component/organism/chatbot-scenario",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"funnel",
+		"automation",
+		"chatbot",
+		"conversation design"
+	],
+	"sources": [
+		{
+			"title": "Conversational Design",
+			"author": "Erika Hall",
+			"year": 2018
+		}
+	],
+	"related": [
+		"sales-funnels/component/organism/messenger-sequence"
+	]
+}

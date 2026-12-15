@@ -1,0 +1,37 @@
+{
+	"id": "copywriting/component/organism/info-style-checker",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"editing",
+		"clarity"
+	],
+	"origin": {
+		"author": "Maxim Ilyakhov",
+		"year": 2016
+	},
+	"sources": [
+		{
+			"title": "Пиши, сокращай",
+			"author": "Maxim Ilyakhov, Lyudmila Sarycheva",
+			"year": 2016
+		},
+		{
+			"title": "On Writing Well",
+			"author": "William Zinsser",
+			"year": 1976
+		}
+	],
+	"related": [
+		"brand-management/component/organism/tone-of-voice",
+		"copywriting/component/organism/copywriting-brief"
+	]
+}

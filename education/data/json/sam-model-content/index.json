@@ -1,0 +1,31 @@
+{
+	"id": "education/component/organism/sam-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"instructional design",
+		"agile",
+		"prototyping"
+	],
+	"origin": {
+		"author": "Michael Allen",
+		"year": 2012
+	},
+	"sources": [
+		{
+			"title": "Leaving ADDIE for SAM",
+			"author": "Michael Allen, Richard Sites",
+			"year": 2012
+		}
+	],
+	"related": [
+		"education/component/organism/addie-model"
+	]
+}

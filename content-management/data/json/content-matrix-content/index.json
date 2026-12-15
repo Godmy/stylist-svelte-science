@@ -1,0 +1,30 @@
+{
+	"id": "content-management/component/organism/content-matrix",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"content strategy",
+		"content marketing"
+	],
+	"origin": {
+		"author": "Dave Chaffey (Smart Insights)"
+	},
+	"sources": [
+		{
+			"title": "The Content Marketing Matrix",
+			"author": "Dave Chaffey, Smart Insights",
+			"url": "https://www.smartinsights.com/content-management/content-marketing-strategy/the-content-marketing-matrix-new-infographic/"
+		}
+	],
+	"related": [
+		"content-management/component/organism/hero-hub-help",
+		"content-management/component/organism/content-rubricator"
+	]
+}

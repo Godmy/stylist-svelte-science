@@ -1,0 +1,28 @@
+{
+	"id": "copywriting/component/organism/offer-builder",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"offer",
+		"sales",
+		"copywriting"
+	],
+	"sources": [
+		{
+			"title": "$100M Offers",
+			"author": "Alex Hormozi",
+			"year": 2021
+		}
+	],
+	"related": [
+		"copywriting/component/organism/odc-formula",
+		"copywriting/component/organism/unique-selling-proposition",
+		"sales-funnels/component/organism/product-ladder"
+	]
+}

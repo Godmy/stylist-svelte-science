@@ -1,0 +1,26 @@
+{
+	"id": "visual-design/component/organism/moodboard",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"moodboard",
+		"visual direction",
+		"brand"
+	],
+	"sources": [
+		{
+			"title": "Designing Brand Identity",
+			"author": "Alina Wheeler"
+		}
+	],
+	"related": [
+		"visual-design/component/organism/visual-hierarchy-audit",
+		"brand-management/component/organism/brandbook"
+	]
+}

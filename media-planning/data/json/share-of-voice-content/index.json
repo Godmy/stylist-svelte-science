@@ -1,0 +1,36 @@
+{
+	"id": "media-planning/component/organism/share-of-voice",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"share of voice",
+		"budget",
+		"calculator"
+	],
+	"origin": {
+		"author": "John Philip Jones",
+		"year": 1990
+	},
+	"sources": [
+		{
+			"title": "Ad Spending: Maintaining Market Share",
+			"author": "John Philip Jones",
+			"year": 1990
+		},
+		{
+			"title": "The Long and the Short of It",
+			"author": "Les Binet, Peter Field",
+			"year": 2013
+		}
+	],
+	"related": [
+		"media-planning/component/organism/media-mix"
+	]
+}

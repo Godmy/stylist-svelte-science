@@ -1,0 +1,32 @@
+{
+	"id": "copywriting/component/organism/schwartz-awareness-levels",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"copywriting",
+		"awareness",
+		"audience"
+	],
+	"origin": {
+		"author": "Eugene M. Schwartz",
+		"year": 1966
+	},
+	"sources": [
+		{
+			"title": "Breakthrough Advertising",
+			"author": "Eugene M. Schwartz",
+			"year": 1966
+		}
+	],
+	"related": [
+		"copywriting/component/organism/lead-types",
+		"copywriting/component/organism/sales-page-structure"
+	]
+}

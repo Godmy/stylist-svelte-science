@@ -1,0 +1,32 @@
+{
+	"id": "marketing/component/organism/user-behavior-metrics",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"product analytics",
+		"ux",
+		"engagement"
+	],
+	"origin": {
+		"author": "Kerry Rodden, Hilary Hutchinson, Xin Fu (HEART)",
+		"year": 2010
+	},
+	"sources": [
+		{
+			"title": "Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications",
+			"author": "Kerry Rodden, Hilary Hutchinson, Xin Fu",
+			"year": 2010
+		}
+	],
+	"related": [
+		"marketing/component/organism/traffic-analytics",
+		"analytics/component/organism/north-star-metric"
+	]
+}

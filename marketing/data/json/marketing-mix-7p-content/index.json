@@ -1,0 +1,30 @@
+{
+	"id": "marketing/component/organism/marketing-mix-7p",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"marketing mix",
+		"services"
+	],
+	"origin": {
+		"author": "Bernard H. Booms, Mary J. Bitner",
+		"year": 1981
+	},
+	"sources": [
+		{
+			"title": "Marketing Strategies and Organization Structures for Service Firms",
+			"author": "Bernard H. Booms, Mary J. Bitner",
+			"year": 1981
+		}
+	],
+	"related": [
+		"marketing/component/organism/marketing-mix-4p"
+	]
+}

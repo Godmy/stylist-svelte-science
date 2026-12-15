@@ -1,0 +1,38 @@
+{
+	"id": "ux/component/organism/nielsen-heuristics-audit",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"usability",
+		"heuristic evaluation",
+		"audit"
+	],
+	"origin": {
+		"author": "Jakob Nielsen, Rolf Molich",
+		"year": 1990
+	},
+	"sources": [
+		{
+			"title": "10 Usability Heuristics for User Interface Design",
+			"author": "Jakob Nielsen, Nielsen Norman Group",
+			"year": 1994,
+			"url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+		},
+		{
+			"title": "Heuristic evaluation of user interfaces",
+			"author": "Jakob Nielsen, Rolf Molich",
+			"year": 1990
+		}
+	],
+	"related": [
+		"ux/component/organism/wcag-accessibility-audit",
+		"visual-design/component/organism/visual-hierarchy-audit"
+	]
+}

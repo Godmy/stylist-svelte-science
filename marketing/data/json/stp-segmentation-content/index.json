@@ -1,0 +1,36 @@
+{
+	"id": "marketing/component/organism/stp-segmentation",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"segmentation",
+		"targeting",
+		"positioning"
+	],
+	"origin": {
+		"author": "Wendell R. Smith (segmentation)",
+		"year": 1956
+	},
+	"sources": [
+		{
+			"title": "Product Differentiation and Market Segmentation as Alternative Marketing Strategies",
+			"author": "Wendell R. Smith",
+			"year": 1956
+		},
+		{
+			"title": "Marketing Management",
+			"author": "Philip Kotler, Kevin Lane Keller"
+		}
+	],
+	"related": [
+		"marketing/component/organism/buyer-persona",
+		"marketing/component/organism/marketing-mix-4p"
+	]
+}

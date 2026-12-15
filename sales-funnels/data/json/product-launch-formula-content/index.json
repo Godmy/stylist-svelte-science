@@ -1,0 +1,32 @@
+{
+	"id": "sales-funnels/component/organism/product-launch-formula",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"launch",
+		"email",
+		"funnel"
+	],
+	"origin": {
+		"author": "Jeff Walker",
+		"year": 2014
+	},
+	"sources": [
+		{
+			"title": "Launch",
+			"author": "Jeff Walker",
+			"year": 2014
+		}
+	],
+	"related": [
+		"sales-funnels/component/organism/warm-up-scenario",
+		"sales-funnels/component/organism/email-sequence"
+	]
+}

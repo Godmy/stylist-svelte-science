@@ -1,0 +1,27 @@
+{
+	"id": "content-management/component/organism/editorial-policy",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"editorial",
+		"governance",
+		"quality"
+	],
+	"sources": [
+		{
+			"title": "The Elements of Journalism",
+			"author": "Bill Kovach, Tom Rosenstiel",
+			"year": 2001
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-strategy-quad",
+		"copywriting/component/organism/info-style-checker"
+	]
+}

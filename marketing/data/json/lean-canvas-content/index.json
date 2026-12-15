@@ -1,0 +1,32 @@
+{
+	"id": "marketing/component/organism/lean-canvas",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"startup",
+		"business model",
+		"hypothesis"
+	],
+	"origin": {
+		"author": "Ash Maurya",
+		"year": 2010
+	},
+	"sources": [
+		{
+			"title": "Running Lean",
+			"author": "Ash Maurya",
+			"year": 2012
+		}
+	],
+	"related": [
+		"marketing/component/organism/business-model-canvas",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

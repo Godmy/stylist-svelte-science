@@ -1,0 +1,30 @@
+{
+	"id": "chemistry/component/organism/periodic-element-absorption-spectrum",
+	"kind": [
+		"reference"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"spectroscopy",
+		"light",
+		"chemistry"
+	],
+	"origin": {
+		"author": "Gustav Kirchhoff, Robert Bunsen",
+		"year": 1859
+	},
+	"sources": [
+		{
+			"title": "NIST Atomic Spectra Database",
+			"author": "National Institute of Standards and Technology",
+			"url": "https://www.nist.gov/pml/atomic-spectra-database"
+		}
+	],
+	"related": [
+		"chemistry/component/organism/periodic-element-detail-card"
+	]
+}

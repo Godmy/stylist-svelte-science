@@ -1,0 +1,36 @@
+{
+	"id": "storytelling/component/organism/heros-journey",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"storytelling",
+		"narrative",
+		"myth"
+	],
+	"origin": {
+		"author": "Joseph Campbell, 1949; Christopher Vogler, 1992"
+	},
+	"sources": [
+		{
+			"title": "The Hero with a Thousand Faces",
+			"author": "Joseph Campbell",
+			"year": 1949
+		},
+		{
+			"title": "The Writer’s Journey",
+			"author": "Christopher Vogler",
+			"year": 1992
+		}
+	],
+	"related": [
+		"storytelling/component/organism/story-brand",
+		"brand-management/component/organism/brand-archetypes"
+	]
+}

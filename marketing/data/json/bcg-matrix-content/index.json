@@ -1,0 +1,31 @@
+{
+	"id": "marketing/component/organism/bcg-matrix",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"strategy",
+		"portfolio",
+		"product"
+	],
+	"origin": {
+		"author": "Bruce D. Henderson, Boston Consulting Group",
+		"year": 1970
+	},
+	"sources": [
+		{
+			"title": "The Product Portfolio",
+			"author": "Bruce D. Henderson",
+			"year": 1970
+		}
+	],
+	"related": [
+		"marketing/component/organism/ansoff-matrix"
+	]
+}

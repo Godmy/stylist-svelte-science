@@ -1,0 +1,36 @@
+{
+	"id": "brand-management/component/organism/keller-brand-pyramid",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"brand equity",
+		"loyalty",
+		"measurement"
+	],
+	"origin": {
+		"author": "Kevin Lane Keller",
+		"year": 2001
+	},
+	"sources": [
+		{
+			"title": "Building Customer-Based Brand Equity",
+			"author": "Kevin Lane Keller",
+			"year": 2001
+		},
+		{
+			"title": "Strategic Brand Management",
+			"author": "Kevin Lane Keller"
+		}
+	],
+	"related": [
+		"brand-management/component/organism/brand-wheel",
+		"brand-management/component/organism/kapferer-identity-prism"
+	]
+}

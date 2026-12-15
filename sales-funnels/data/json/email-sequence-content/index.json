@@ -1,0 +1,26 @@
+{
+	"id": "sales-funnels/component/organism/email-sequence",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"funnel",
+		"automation",
+		"email"
+	],
+	"sources": [
+		{
+			"title": "Email Marketing Rules",
+			"author": "Chad S. White"
+		}
+	],
+	"related": [
+		"sales-funnels/component/organism/warm-up-scenario",
+		"sales-funnels/component/organism/messenger-sequence"
+	]
+}

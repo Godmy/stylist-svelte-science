@@ -1,0 +1,38 @@
+{
+	"id": "marketing/component/organism/buyer-persona",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"customer",
+		"research",
+		"persona"
+	],
+	"origin": {
+		"author": "Alan Cooper",
+		"year": 1999
+	},
+	"sources": [
+		{
+			"title": "The Inmates Are Running the Asylum",
+			"author": "Alan Cooper",
+			"year": 1999
+		},
+		{
+			"title": "Buyer Personas",
+			"author": "Adele Revella",
+			"year": 2015
+		}
+	],
+	"related": [
+		"marketing/component/organism/jobs-to-be-done",
+		"marketing/component/organism/stp-segmentation",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

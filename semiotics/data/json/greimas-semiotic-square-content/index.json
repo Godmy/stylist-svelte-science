@@ -1,0 +1,38 @@
+{
+	"id": "semiotics/component/organism/greimas-semiotic-square",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "advanced",
+	"tags": [
+		"meaning",
+		"opposition",
+		"positioning",
+		"semiotics"
+	],
+	"origin": {
+		"author": "Algirdas Julien Greimas",
+		"year": 1966
+	},
+	"sources": [
+		{
+			"title": "Sémantique structurale",
+			"author": "Algirdas Julien Greimas",
+			"year": 1966
+		},
+		{
+			"title": "Semiotics: The Basics",
+			"author": "Daniel Chandler",
+			"year": 2002
+		}
+	],
+	"related": [
+		"semiotics/component/organism/peirce-sign-analysis",
+		"brand-management/component/organism/brand-archetypes"
+	]
+}

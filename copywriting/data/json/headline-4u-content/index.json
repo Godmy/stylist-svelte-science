@@ -1,0 +1,29 @@
+{
+	"id": "copywriting/component/organism/headline-4u",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"headline",
+		"testing"
+	],
+	"origin": {
+		"author": "Michael Masterson, American Writers & Artists Inc."
+	},
+	"sources": [
+		{
+			"title": "4U headline formula (AWAI copywriting training)",
+			"author": "Michael Masterson"
+		}
+	],
+	"related": [
+		"copywriting/component/organism/schwartz-awareness-levels",
+		"copywriting/component/organism/lead-types"
+	]
+}

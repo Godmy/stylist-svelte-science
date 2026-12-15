@@ -1,0 +1,28 @@
+{
+	"id": "content-management/component/organism/content-model",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "advanced",
+	"tags": [
+		"content model",
+		"structured content",
+		"cms"
+	],
+	"sources": [
+		{
+			"title": "Designing Connected Content",
+			"author": "Carrie Hane, Mike Atherton",
+			"year": 2017
+		}
+	],
+	"related": [
+		"content-management/component/organism/content-taxonomy",
+		"content-management/component/organism/content-strategy-quad"
+	]
+}

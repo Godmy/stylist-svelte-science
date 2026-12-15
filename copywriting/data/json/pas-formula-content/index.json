@@ -1,0 +1,25 @@
+{
+	"id": "copywriting/component/organism/pas-formula",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"formula"
+	],
+	"sources": [
+		{
+			"title": "PAS formula (direct-response copywriting practice)"
+		}
+	],
+	"related": [
+		"copywriting/component/organism/aida-formula",
+		"copywriting/component/organism/bab-formula"
+	]
+}

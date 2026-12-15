@@ -1,0 +1,36 @@
+{
+	"id": "marketing/component/organism/jobs-to-be-done",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"customer",
+		"innovation",
+		"research"
+	],
+	"origin": {
+		"author": "Clayton M. Christensen; Anthony W. Ulwick"
+	},
+	"sources": [
+		{
+			"title": "Competing Against Luck",
+			"author": "Clayton M. Christensen, Taddy Hall, Karen Dillon, David S. Duncan",
+			"year": 2016
+		},
+		{
+			"title": "Jobs to be Done: Theory to Practice",
+			"author": "Anthony W. Ulwick",
+			"year": 2016
+		}
+	],
+	"related": [
+		"marketing/component/organism/buyer-persona",
+		"marketing/component/organism/value-proposition-canvas"
+	]
+}

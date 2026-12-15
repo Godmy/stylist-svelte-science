@@ -1,0 +1,33 @@
+{
+	"id": "marketing/component/organism/value-proposition-canvas",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"product",
+		"customer",
+		"value"
+	],
+	"origin": {
+		"author": "Alexander Osterwalder, Yves Pigneur, Greg Bernarda, Alan Smith",
+		"year": 2014
+	},
+	"sources": [
+		{
+			"title": "Value Proposition Design",
+			"author": "Alexander Osterwalder, Yves Pigneur, Greg Bernarda, Alan Smith",
+			"year": 2014
+		}
+	],
+	"related": [
+		"marketing/component/organism/business-model-canvas",
+		"marketing/component/organism/jobs-to-be-done",
+		"marketing/component/organism/buyer-persona"
+	]
+}

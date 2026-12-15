@@ -1,0 +1,33 @@
+{
+	"id": "copywriting/component/organism/sales-page-structure",
+	"kind": [
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"copywriting",
+		"landing page",
+		"conversion"
+	],
+	"sources": [
+		{
+			"title": "Breakthrough Advertising",
+			"author": "Eugene M. Schwartz",
+			"year": 1966
+		},
+		{
+			"title": "The Adweek Copywriting Handbook",
+			"author": "Joseph Sugarman",
+			"year": 2006
+		}
+	],
+	"related": [
+		"copywriting/component/organism/lead-types",
+		"copywriting/component/organism/schwartz-awareness-levels",
+		"copywriting/component/organism/offer-builder"
+	]
+}

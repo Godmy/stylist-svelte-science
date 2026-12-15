@@ -1,0 +1,32 @@
+{
+	"id": "storytelling/component/organism/story-brand",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"storytelling",
+		"messaging",
+		"brand"
+	],
+	"origin": {
+		"author": "Donald Miller",
+		"year": 2017
+	},
+	"sources": [
+		{
+			"title": "Building a StoryBrand",
+			"author": "Donald Miller",
+			"year": 2017
+		}
+	],
+	"related": [
+		"storytelling/component/organism/heros-journey",
+		"copywriting/component/organism/sales-page-structure"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"id": "brand-management/component/organism/tone-of-voice",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"tone of voice",
+		"copywriting",
+		"brand"
+	],
+	"origin": {
+		"author": "Nielsen Norman Group (four dimensions)",
+		"year": 2016
+	},
+	"sources": [
+		{
+			"title": "The Four Dimensions of Tone of Voice",
+			"author": "Kate Moran, Nielsen Norman Group",
+			"year": 2016,
+			"url": "https://www.nngroup.com/articles/tone-of-voice-dimensions/"
+		}
+	],
+	"related": [
+		"brand-management/component/organism/brand-platform",
+		"brand-management/component/organism/brand-archetypes",
+		"copywriting/component/organism/info-style-checker"
+	]
+}
