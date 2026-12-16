@@ -4,7 +4,7 @@ Public source module of the stylist-svelte library: applied sciences as Svelte 5
 
 Domains: `chemistry`, `marketing`, `brand-management`, `copywriting`, `storytelling`,
 `content-management`, `sales-funnels`, `media-planning`, `semiotics`, `visual-design`, `ux`,
-`education`, `analytics`, `audience`.
+`education`, `analytics`, `audience`, `publishing`.
 
 | Domain               | Contents                                                                                                                                            | Origin                                      |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
@@ -22,6 +22,7 @@ Domains: `chemistry`, `marketing`, `brand-management`, `copywriting`, `storytell
 | `education`          | Bloom, ADDIE, SAM, Gagné, Kirkpatrick, competency map                                                                                               | new                                         |
 | `analytics`          | MetricCalculator, AARRR, North Star, unit economics, A/B test plan                                                                                  | new                                         |
 | `audience`           | customer avatar, empathy map, 5W, segment × product matrix, CJM, Mom Test interview, Kano, PMF survey, RFM, segment attractiveness, pains and gains | new                                         |
+| `publishing`         | publishing chain: media plan, content plan, publication with channel placements, topic queue, channel regularity                                    | new                                         |
 
 Part of the shared stylist-svelte package. Source ownership is registered in the umbrella
 `modules.json`; indexing and sandbox integration are managed by the umbrella repository.

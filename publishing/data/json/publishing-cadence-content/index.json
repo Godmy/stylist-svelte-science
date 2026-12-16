@@ -1,0 +1,34 @@
+{
+	"id": "publishing/component/organism/publishing-cadence",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"regularity",
+		"frequency",
+		"channels"
+	],
+	"sources": [
+		{
+			"title": "Epic Content Marketing",
+			"author": "Joe Pulizzi",
+			"year": 2013
+		},
+		{
+			"title": "Advertising Media Planning",
+			"author": "Jack Z. Sissors, Roger B. Baron",
+			"year": 2010
+		}
+	],
+	"related": [
+		"publishing/component/organism/media-plan",
+		"publishing/component/organism/publication",
+		"media-planning/component/organism/scheduling-strategy"
+	]
+}

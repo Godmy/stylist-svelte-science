@@ -1,0 +1,35 @@
+{
+	"id": "publishing/component/organism/content-plan",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"content plan",
+		"editorial planning",
+		"taxonomy"
+	],
+	"sources": [
+		{
+			"title": "Content Strategy for the Web",
+			"author": "Kristina Halvorson, Melissa Rach",
+			"year": 2012
+		},
+		{
+			"title": "Everybody Writes",
+			"author": "Ann Handley",
+			"year": 2014
+		}
+	],
+	"related": [
+		"publishing/component/organism/media-plan",
+		"publishing/component/organism/topic-queue",
+		"content-management/component/organism/content-plan",
+		"content-management/component/organism/content-rubricator"
+	]
+}

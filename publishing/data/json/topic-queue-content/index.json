@@ -1,0 +1,34 @@
+{
+	"id": "publishing/component/organism/topic-queue",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"ideas",
+		"editorial backlog",
+		"planning"
+	],
+	"sources": [
+		{
+			"title": "Content Strategy for the Web",
+			"author": "Kristina Halvorson, Melissa Rach",
+			"year": 2012
+		},
+		{
+			"title": "Epic Content Marketing",
+			"author": "Joe Pulizzi",
+			"year": 2013
+		}
+	],
+	"related": [
+		"publishing/component/organism/content-plan",
+		"publishing/component/organism/publishing-chain",
+		"content-management/component/organism/content-calendar"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"id": "publishing/component/organism/publication",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "basic",
+	"tags": [
+		"publication",
+		"cope",
+		"multichannel"
+	],
+	"sources": [
+		{
+			"title": "COPE: Create Once, Publish Everywhere",
+			"author": "Daniel Jacobson, NPR",
+			"year": 2009
+		},
+		{
+			"title": "Everybody Writes",
+			"author": "Ann Handley",
+			"year": 2014
+		}
+	],
+	"related": [
+		"publishing/component/organism/content-plan",
+		"publishing/component/organism/publishing-cadence",
+		"publishing/component/organism/publishing-chain"
+	]
+}

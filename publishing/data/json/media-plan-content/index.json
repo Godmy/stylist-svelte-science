@@ -1,0 +1,35 @@
+{
+	"id": "publishing/component/organism/media-plan",
+	"kind": [
+		"reference",
+		"practice"
+	],
+	"status": "draft",
+	"version": 1,
+	"updated": "2026-12-15",
+	"reviewAfter": "2027-12-15",
+	"level": "intermediate",
+	"tags": [
+		"media planning",
+		"goals",
+		"channels"
+	],
+	"sources": [
+		{
+			"title": "Advertising Media Planning",
+			"author": "Jack Z. Sissors, Roger B. Baron",
+			"year": 2010
+		},
+		{
+			"title": "Epic Content Marketing",
+			"author": "Joe Pulizzi",
+			"year": 2013
+		}
+	],
+	"related": [
+		"publishing/component/organism/publishing-chain",
+		"publishing/component/organism/publishing-cadence",
+		"media-planning/component/organism/media-mix",
+		"audience/component/organism/customer-avatar"
+	]
+}
